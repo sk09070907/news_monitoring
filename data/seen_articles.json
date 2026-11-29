@@ -1,11 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE52V3Zld2swWkkyblczcTBBNEZESm9VU2xHZlBtZWg2N0xSQ1F3cW1ZVUpLOGJqc3B5M3pidkdkRkhFMVp4N3BnZzJTTmllMU0wWXg2LS1RZmNNQlBoR0pEdjZtdE5PLUc3X2Fr?oc=5": {
-      "title": "【フィリップス・タブレット】楽天ブラックフライデーに参加、PHILIPSのAndroidタブレット全4モデルが11月19日～25日の期間中、最大14%OFF - 時事ドットコム",
-      "company": "楽天",
-      "source": "時事通信",
-      "seen_at": "2026-11-22T05:03:41.443721+00:00"
-    },
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWV0pxc2VuOUFqSjJCLU5BZ0hzMTVPU3VVQUxpc2dHX1JKb0NMS3VzU3k5Z2xhRmU1alJxVHhQbVZLQkYwTlFpMUl2c1pJWEhmaDhPUFphbW9UXzNCSzJuNWFwSDVndFpmTEg1OQ?oc=5": {
       "title": "東電、柏崎刈羽原発で死亡事故 安全確認まで全工事を中止 - 日本経済新聞",
       "company": "東京電力ホールディングス",
@@ -1685,7 +1679,13 @@
       "company": "西武ホールディングス",
       "source": "日本経済新聞",
       "seen_at": "2026-11-29T01:48:57.504019+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBETXpSai1GX2gyUmpQMldKZFhkSFlxODRjaDRMNGMxYVloYmJYS1lwM25qUGd4LWc4RWZtZFozN2ZfU0s4QnZxLUdhZnFma1JEeFU5WFNnbVJ2T2NENWtpUm1uUFJ4bjNiMGJZ?oc=5": {
+      "title": "【 Butter Butler 】1日600本売り上げた！海老名SA限定『バターカステラ』が、12/1（火）公式オンラインストア・楽天に登場。 - 時事ドットコム",
+      "company": "楽天",
+      "source": "時事通信",
+      "seen_at": "2026-11-29T05:37:16.390615+00:00"
     }
   },
-  "last_updated": "2026-11-29T01:48:57.504358+00:00"
+  "last_updated": "2026-11-29T05:37:16.390890+00:00"
 }

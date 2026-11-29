@@ -1,17 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DbVVsREd4TWZtcjN2eDZzUV83Rkc5ajN5akdOeF9Fem5lYzhmX0h4eFAtN0xOMzB2cUt5V3JKS21sWXV1RlRnSlVTRUZmRXp5RERBNDlSd0E5Q3hpbjJuVjBCQktvTmNJVjN2Zg?oc=5": {
-      "title": "ミドリムシからリチウムイオン電池の正極材料を開発 産総研 - 日本経済新聞",
-      "company": "イオン",
-      "source": "日本経済新聞",
-      "seen_at": "2026-11-22T00:51:54.139183+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81MzBZRy05WEJhbVZBOXUyMUF5ZFlRT3hLMDlzdFFHanNjMVNkdnlLdzQ3cnVqMFA5RjdweVdBUWhSQnpndnByUURTTFZqaTA?oc=5": {
-      "title": "DBJ証券株式会社【日本政策投資銀行グループ】の転職・求人情報 - 日経転職版",
-      "company": "日本政策投資銀行",
-      "source": "日本経済新聞",
-      "seen_at": "2026-11-22T00:51:54.139183+00:00"
-    },
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE52V3Zld2swWkkyblczcTBBNEZESm9VU2xHZlBtZWg2N0xSQ1F3cW1ZVUpLOGJqc3B5M3pidkdkRkhFMVp4N3BnZzJTTmllMU0wWXg2LS1RZmNNQlBoR0pEdjZtdE5PLUc3X2Fr?oc=5": {
       "title": "【フィリップス・タブレット】楽天ブラックフライデーに参加、PHILIPSのAndroidタブレット全4モデルが11月19日～25日の期間中、最大14%OFF - 時事ドットコム",
       "company": "楽天",
@@ -1685,7 +1673,19 @@
       "company": "トヨタ自動車",
       "source": "時事通信",
       "seen_at": "2026-11-28T17:21:44.005894+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5OEkwNEdrUlc4aUtnalFDOXNJZFQtaEIyNmMtdzI0ZUhGRm8wRHBHS19TdTBNSUFfTHBNNjM2ZF85QUFJTlFJZTM1Z3NkT3k3bHh5eko5eTJkZmk3LV80MDZNRmtfYnRuN0g4?oc=5": {
+      "title": "【楽天スーパーSALE】Novilla「律」薄型マットレスが期間限定10％OFF！3・5・7cmから選べる、快適な睡眠環境へ - 時事ドットコム",
+      "company": "楽天",
+      "source": "時事通信",
+      "seen_at": "2026-11-29T01:48:57.504019+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oeGwzMTFodjlRRFFBbUxJdjhWNHNKMUpGOEplWkM0NmFUR3ZBcXllVU8zM1hjOXlrVGtYd0JfRHc0QVdVRV96SlI0NHJhVkRvNTBpbTJ1R04zLU4yMS03T1dtSnBDWDhOYnotcQ?oc=5": {
+      "title": "埼玉・秩父で訪日客向け「冒険ツアー」 西武HD、旅館泊で里山巡り - 日本経済新聞",
+      "company": "西武ホールディングス",
+      "source": "日本経済新聞",
+      "seen_at": "2026-11-29T01:48:57.504019+00:00"
     }
   },
-  "last_updated": "2026-11-28T17:21:44.006067+00:00"
+  "last_updated": "2026-11-29T01:48:57.504358+00:00"
 }

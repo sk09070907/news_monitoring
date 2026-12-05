@@ -1,23 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aWVNoN1ItVTJ0a090NUJQMm03UzZKTWs3NE1FSEtpeURXMU1FeUFham4ta1M4Mlc2ZUNJVzZ5aXNHQzFkaWpqSlliSlNhblFxNmF5MXp2UFVFM3hQNEZSZUVpY0hPemNkNGZxTA?oc=5": {
-      "title": "社内炭素価格､「GX500」上位20社9割超が設定 豊田通商は3万円 - 日本経済新聞",
-      "company": "豊田通商",
-      "source": "日本経済新聞",
-      "seen_at": "2026-11-28T03:02:01.241358+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rd2lFTDJ1VlNuQ3d3RFpfU0ZFTngwc3NzV0Vkd0ZlQmc3Zm1PWnlFSlZhUXR0d0ZXeUJvc0ZxTURHS3g0VXJhX3VBNmtlTkdPSnNBUmdOZEdEb3NVV3RVdWRGVXJ5YXFlc1F3?oc=5": {
-      "title": "NTTデータMSE社員が「2026年度グッドデザイン・ニューホープ賞」に2年連続入選 - 時事ドットコム",
-      "company": "NTT",
-      "source": "時事通信",
-      "seen_at": "2026-11-28T03:02:01.241358+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Oa1RWUjFoa0VaQU85UHZ1bWpxcTJjTkd1WElOcmlBbDdENFphMTNybkVlM1pNcENjZW5OaHpmYm1HNFJWMWxWQnBPMWF2YVdMVEl4Ri1MY2FlWHk0WGhXWDl1ckZidzBDSngw?oc=5": {
-      "title": "移動時間も、旅の楽しみに。studio15、近鉄「名阪特急」の魅力を伝えるショートドラマを制作 - 時事ドットコム",
-      "company": "近畿日本鉄道",
-      "source": "時事通信",
-      "seen_at": "2026-11-28T03:02:01.241358+00:00"
-    },
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1R4N25VdGVhQXJYNmJ0NHdlNEpaeUx0OE54NjdtRnpPb21GWkJtb1JJcU1ha2g5ejllUnhHekpOdmc0cTV1QUhwNk5remdVZWlSM19NcGJQcTlrbmkzWmZtTExoVXVOWThpeVlBNVhGdjFoVko3WmNRQlNIaTdvS0sxMUMxVEltWWR1NzhhWGtfekxUZUI5WWtpeXlFLURPdU40Q1RhcWJIcEdu?oc=5": {
       "title": "「トヨタのフィジカルAI」「光電融合で標準化」 注目5本 - 日本経済新聞",
       "company": "トヨタ自動車",
@@ -1451,7 +1433,13 @@
       "company": "関西電力",
       "source": "日本経済新聞",
       "seen_at": "2026-12-05T02:45:07.286142+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE96UFEyV1VPUGVmZnlwR01pY3NDNkZqc3Z4UDdxWjRzMlp1YjRJZTFfY21kLUtVbDB5SVA5c0JqLWdnOUdWVXBpN01leXFlWVBmV1FqZXJfTl9OWnY3S2Z0dHlvMDc4U2Q1VzBz?oc=5": {
+      "title": "【楽天スーパーSALE】最大62％OFF！GMKtecの人気ミニPC5機種が半額以下に！ - 時事ドットコム",
+      "company": "楽天",
+      "source": "時事通信",
+      "seen_at": "2026-12-05T05:59:55.232357+00:00"
     }
   },
-  "last_updated": "2026-12-05T02:45:07.286401+00:00"
+  "last_updated": "2026-12-05T05:59:55.232596+00:00"
 }

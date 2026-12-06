@@ -1,11 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBETXpSai1GX2gyUmpQMldKZFhkSFlxODRjaDRMNGMxYVloYmJYS1lwM25qUGd4LWc4RWZtZFozN2ZfU0s4QnZxLUdhZnFma1JEeFU5WFNnbVJ2T2NENWtpUm1uUFJ4bjNiMGJZ?oc=5": {
-      "title": "【 Butter Butler 】1日600本売り上げた！海老名SA限定『バターカステラ』が、12/1（火）公式オンラインストア・楽天に登場。 - 時事ドットコム",
-      "company": "楽天",
-      "source": "時事通信",
-      "seen_at": "2026-11-29T05:37:16.390615+00:00"
-    },
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BbzhJeEZIWVJENzJqOFdMV0VTNURROTZjVDVWbUZTWWlFZmlYYS10eHU1X3ZfckdpZU8tUi1zcWRmV0lWaXNjMGJBNW9fc21adjcwZTlyWjJZZkZGSEtCXzI5RUVZTTQ?oc=5": {
       "title": "国内通信会社が衛星通信に注力 楽天は自律性確保、NTTは光による大容量化 - 日経クロステック",
       "company": "NTT",
@@ -1399,5 +1393,5 @@
       "seen_at": "2026-12-05T15:29:20.579634+00:00"
     }
   },
-  "last_updated": "2026-12-06T02:00:31.389948+00:00"
+  "last_updated": "2026-12-06T05:48:57.755003+00:00"
 }

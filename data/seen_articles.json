@@ -1,53 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52TUpWZl9QNDNUcDBLSGFkRGRCSEdNd2dqRGwxdHFxd3F4cEFIV0VvN081VjA0QndndThucDdwLUNDaDRVQjN0VlRNcUZyMjNxdkhvNXlOSHQ5OGlK?oc=5": {
-      "title": "楽天証券が情報漏洩原因を公表、顧客データを加工せず検証に 防御設定に穴 - 日経クロステック",
-      "company": "楽天",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-04T12:57:11.914883+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iaE5yQkNJU0Y2d0MzejA1ekNmS1lCOEtRcXd1bXE1bWZZX3lMSGZoSEluM1U1MGdLVkJYaEI0aU5yTlZpSVZCd3JQTjNrVGQ5Z1F1bg?oc=5": {
-      "title": "◎楽天証券、被害補償を検討 - 時事通信ニュース",
-      "company": "楽天",
-      "source": "時事通信",
-      "seen_at": "2026-12-04T12:57:11.914883+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxbF9LRDk0NUhsM3VDUkZpanpYMkJBZkZCeTJjZ3NiMXBXNHlZZURKSVNKUlJTencwZlVWb1pxTFR4cEFwY3RLN05yVWJ6ZjNOU05GRw?oc=5": {
-      "title": "楽天証券、不正アクセス被害顧客に補償検討＝専門チーム設置 - 時事通信ニュース",
-      "company": "楽天",
-      "source": "時事通信",
-      "seen_at": "2026-12-04T12:57:11.914883+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jNmFpN3ZSdXRlaFpDTWdBcUpyVjVNZWNQLTZhRGJyOExWT0sxWk5lUTY3aWFrVEwyNjBNS0ljN0tKcTNvanB6WUUySnpXblRVcmx3el9YaFJnZHpETTlUa2t5dw?oc=5": {
-      "title": "楽天証券、不正アクセス被害顧客に補償検討 専門チーム設置 - 時事ドットコム",
-      "company": "楽天",
-      "source": "時事通信",
-      "seen_at": "2026-12-04T12:57:11.914883+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QMG5HOXhBRkU1WnhMaUxsbFhuOGU5aHlRNXBQdl9DbDJ0UDVqdmk2cUx1QVRMMk5tNkpVcWlqYVc3U1l4M3AzV1pWU2pTb045aGNYS0hHUGp1clRpVVZzZU1DcGVNWVRmcnJvYg?oc=5": {
-      "title": "中部電力系、家庭向け電気のウェブ窓口停止 システムに不正アクセス - 日本経済新聞",
-      "company": "中部電力",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-04T12:57:11.914883+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2MmNROGdxaUJUTE5SVWVKcWplWWV3ZDFqNVl6M1I3WGl6SDJyUGZIZ2M4UVhLekJUR3FXNkNSSnhFVnBWUDlpLVhrMFB6bUN5MGpLVnRZZVhyNEQtUjkxSkFvTWZMX3lYRXR6aQ?oc=5": {
-      "title": "北陸電力、会員サービス「ほくリンク」に不正アクセス 一時停止 - 日本経済新聞",
-      "company": "北陸電力",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-04T12:57:11.914883+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZUG0zWHNyZ0VOT1d6NVFFLVdvUW5jaFNCZVVORXo2dDc3eGlPRzRKdEcwcENucW9Yb0xxV2duZWJkVFhxc0xUc1h5SDJ0WS1DWlhXWVBzdWhVN2xjVG40UE5kX1JzMkVNOEJQUw?oc=5": {
-      "title": "◇四国電（9507）第338回社債発行 - 日本経済新聞",
-      "company": "四国電力",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-04T12:57:11.914883+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YZm1iWHJNRm9qTDd4cTlZOGVlakZrWGRDMUg4TEk1NjYtNXpPUjVsZHViRzZwZThaYXNmYmRYd0Q1ZF8zLTV3R2VpTmlsejJVSVFQWDZ6LTZUMmRnaV9SODNEX3NNMXhXS1E?oc=5": {
-      "title": "大和証券グループ本社[8601]：「サンタチャリティプログラム」10周年～役職員等の募金、今年度は過去最高の1,400万円超～ 2026年12月4日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-      "company": "大和証券グループ本社",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-04T12:57:11.914883+00:00"
-    },
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGNLUUFzSkhiWGVpVzZPNl8wbWplYUJGaE5LTmlKdlE0UkZfNFJDWmNZNXpfaDBSTUktLVltdFMzRTlLckRLVHBGZ3pNZ2FEX213bWFDN0x0djRHVFlScEJDXzVHUnhoWkVXUmx1eUN5NjRzd2VQd2dpVEw0UUZJOTZ1R0tPYk0?oc=5": {
       "title": "「電磁砲で10連射」「NTT、IOWNを月まで延長」 注目5本 - 日本経済新聞",
       "company": "NTT",
@@ -1745,7 +1697,85 @@
       "company": "三井不動産",
       "source": "日本経済新聞",
       "seen_at": "2026-12-11T10:48:21.892444+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZaE0zY2prbFpldzFfdF9PQ1RWYjFCRkNKN21iX1EwWmJiZEhaMl9VNmIyeS1ST3RTQ0JIX0k4LVdJNDJoM1NSdHBxekROdXFhOUdkYnRrVndtR1Z4WFRYRXJDT3doYlJBTHBRUg?oc=5": {
+      "title": "三機工業[1961]：自己株券買付状況報告書（法２４条の６第１項に基づくもの） (有価証券報告書) ：日経会社情報DIGITAL - 日本経済新聞",
+      "company": "三機工業",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-11T13:41:34.849887+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9POVdqejlidnd2TzlMZUNBRUlyOHltYmNmeUZLY3RyQm5GaV9aY3NKSnpfcXltUjBwZ1M0ZGw1UWJ0RkYtd2ZrTUROdC1hT1Z2QmtIZl9yRkkwYVQ5ZnlEbzFzNDFWQmFPb1E?oc=5": {
+      "title": "東亜合成[4045]：東亞合成グループ、12月17日放送の『カンブリア宮殿』で特集～アロンアルフアだけじゃない！生活を支える大手化学メーカー～ 2026年12月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+      "company": "東亞合成",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-11T13:41:34.849887+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnJ4cFhVVXlPY1g5TWtmTVNONXk4RzVHQTFOQXBYODhlSDE1TERsYWRhR3JZTWZNdHNYcXdSQ2NSOTFkOVpoeFJuRFJ2OHBmLWtVbnM1MWhPdUliZF96R2NRNjB0MXZ1WmFTVDVFN3I3TlBCSHo5V245RzdkRlc3bWFuX1BvZUw0a2xKQUlsaGExdWFqSExYQW5aTVI?oc=5": {
+      "title": "東亞合成グループ、12 月 17 日放送の『カンブリア宮殿』で特集 ～アロンアルフアだけじゃない - 日本経済新聞",
+      "company": "東亞合成",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-11T13:41:34.849887+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wd3QyTHpUTXBoVm55RE9CTHIyNGhCMU1pYUxrdDBnRmdMQjZoZ1RCU29jdDc0ZlA4LU4wU1JTdlVLb3VZSmxuLWhYcUpBM2VsUUtUX19aR21EclpJWFBVZzNxeU40OGhfVDhR?oc=5": {
+      "title": "IHIインフラスクエア、製造業AIデータプラットフォームCADDiを導入し、橋梁架設計画における熟練技術者の知見を次世代へつなぐ基盤構築に着手 - 時事ドットコム",
+      "company": "IHI",
+      "source": "時事通信",
+      "seen_at": "2026-12-11T13:41:34.849887+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFZmRSdWVHYVc5YnRZWnpId2tDUUNHM0hHdnhKNVhJSGFONlZKb0JMWXNiT1hsQkdxa3BFRjladnc2RmhJelZBQ3pJOG00VFdxckh5ag?oc=5": {
+      "title": "楽天証券、被害顧客に２０００円 - 時事通信ニュース",
+      "company": "楽天",
+      "source": "時事通信",
+      "seen_at": "2026-12-11T13:41:34.849887+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CaWxPVmJ4eng0SloxNWFWc1FHU3RqZjI2bFk4cnRpVDB1UjNQNkpqeFNEejVhdmY4NVRoZ3dWTUhnSllYNEtrTWN5YkdKNTg?oc=5": {
+      "title": "【冒頭発言・ノーカット】楽天証券、被害顧客に２０００円 社長「心よりおわび」 大規模情報漏えいで会見 - 時事通信ニュース",
+      "company": "楽天",
+      "source": "時事通信",
+      "seen_at": "2026-12-11T13:41:34.849887+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5td2RuZHZMSi1tVDR5Ykh4SFg1YzdvTGg1bld6aEhYOGxSaDNEWlV4VXhMT0NTTG5OSFBDSFdncDJFeVpSRzE2Q0dva3lScDJwcDhLbnR2b0QzbnF5UFozLW8xN2o?oc=5": {
+      "title": "画像・写真：楽天証券、被害顧客に２０００円：時事ドットコム - 時事ドットコム",
+      "company": "楽天",
+      "source": "時事通信",
+      "seen_at": "2026-12-11T13:41:34.849887+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4ySFp6cXdEM3lVWHhiN0hidmhaOHBMQVp1UGVlYkpHZXp6MVM0Nk9MdWZZTS1vVUQ4bDV0cGtjNG9BWTVQYVh6dlk0VWdmdXpwdzNYSA?oc=5": {
+      "title": "◎楽天証券社長「心よりおわび」 - 時事通信ニュース",
+      "company": "楽天",
+      "source": "時事通信",
+      "seen_at": "2026-12-11T13:41:34.849887+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HRldWUjhYVGhwVXhrUE5BWWMyZUl4eHF1S0R2cDVhYVUybU5JZnVpbUhxejhwZnJtTDFCcHppLUVsRFZIMkg3SWQ2djNOQVBC?oc=5": {
+      "title": "楽天証券、被害顧客に２０００円 社長「心よりおわび」 大規模情報漏えいで会見：ニュース動画：時事ドットコム - 時事ドットコム",
+      "company": "楽天",
+      "source": "時事通信",
+      "seen_at": "2026-12-11T13:41:34.849887+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uMm1CbWVQQXREdVpJdzZOU2d6MVBrMEFPLWhIYkdLVFFteExIMDhWQ1BaM3RlRUpYbDVWZFoybWFYYTkxVFhhTkV4Z2xjN2EtaWdTM3VkQXFvZXlVYlhGVjh4Y21MNWV2VnRUbg?oc=5": {
+      "title": "楽天G、携帯通信の店舗運営事業を集約 オンラインと実店舗を融合 - 日本経済新聞",
+      "company": "楽天",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-11T13:41:34.849887+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GTWpRbGZOZmdQTFlUOUdGT05lVHlSMl9IWUZiWmVsNDdBRzRrT083MTJEMnl0Y3Z4NHpFTU1GeWFpOUgxNVd5MkhRMXhuaEpKZm1HWDJQaVZHeWxSZFprQ1pBb3hTQzQ?oc=5": {
+      "title": "楽天証券、本番データ利用に「申請漏れ」 ガバナンス不全露呈 - 日経クロステック",
+      "company": "楽天",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-11T13:41:34.849887+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Pa05TN2IzaVJpMUlnNW9taU1qTWlpdXdfUUFiRERLY1MtUVhaWHBVZk9oUjNla2lEOFMtaExaeHg2MzNkSUlQYmx4cElVV3ppX2hyeEFjMFRZS3QxWjlYUTZ2eFhJY3dKZmk0Vg?oc=5": {
+      "title": "JR東日本、2027年3月ダイヤ改正について発表 - 日本経済新聞",
+      "company": "東日本旅客鉄道",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-11T13:41:34.849887+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3eTZDVlJJbDBuV0pJa2wwZXdTaXNjZHp4d01oYnZmWHdYU1p2Nk1WMktIYVVoYzZiQkwtejFoWnIzR2J3b2RETTZnNmZ0endfVUw4aWswQ1didGdvUHJHMHN1bjIteF9vaFZB?oc=5": {
+      "title": "JR東日本、管内の6つのSuica利用可能エリアを1つに統合し東北本線など計32駅で新たにSuicaサービスを開始 - 日本経済新聞",
+      "company": "東日本旅客鉄道",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-11T13:41:34.849887+00:00"
     }
   },
-  "last_updated": "2026-12-11T10:48:21.892764+00:00"
+  "last_updated": "2026-12-11T13:41:34.850178+00:00"
 }

@@ -1,41 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGNLUUFzSkhiWGVpVzZPNl8wbWplYUJGaE5LTmlKdlE0UkZfNFJDWmNZNXpfaDBSTUktLVltdFMzRTlLckRLVHBGZ3pNZ2FEX213bWFDN0x0djRHVFlScEJDXzVHUnhoWkVXUmx1eUN5NjRzd2VQd2dpVEw0UUZJOTZ1R0tPYk0?oc=5": {
-      "title": "「電磁砲で10連射」「NTT、IOWNを月まで延長」 注目5本 - 日本経済新聞",
-      "company": "NTT",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-05T02:45:07.286142+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9feFBsM1lwVjhnOVU2VTNJS05ONFlkdWw2X0JyUFVSeFUydjRtd05FcHl3T1lpQzhoN2dvaUdKVFFuaTc4d1F0TjdCZ3dWZWJVanAzb20wQ29EYTFyQXdQemNreDQ3SUxTVUd3?oc=5": {
-      "title": "Blueairの新製品も「楽天スーパーSALE」に登場！人気の「Blue Max」「Blue Signature(TM)」シリーズなど全27モデルが特別価格に - 時事ドットコム",
-      "company": "楽天",
-      "source": "時事通信",
-      "seen_at": "2026-12-05T02:45:07.286142+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qTE5pTXRjNVlXUUlvbElNMVpDc09nZTRLdV9XRUMwbXVUYzluTU1hM0VpRjlkcnJMeHhsTlhtWFV2R2U4bjYxTW9ELUtxTHpYc0ZrY2g5ZUJiM3F5cUpYTzdEbjZaWnVKc080?oc=5": {
-      "title": "【MOTTERU】12/4（木) 20:00スタート「楽天スーパーセール」にて新商品・人気商品を最大約66%OFFで販売 - 時事ドットコム",
-      "company": "楽天",
-      "source": "時事通信",
-      "seen_at": "2026-12-05T02:45:07.286142+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xSW9jNzd5eGNzUlZGYmVYaWxNUDFwcXpRWlMxVG1VSW5xaTdxbkt0dUl3OXctQnN6eEVjbVRVRF9BWVhfMHh2UFFTRl9MdHJHSFhfbXQ1ZTZ3VV9JY3RZU3JveGJtZXlUMHNZ?oc=5": {
-      "title": "TERRAMASTER、楽天スーパーSALEでNAS・外付けストレージ8製品を一律20％OFF - 時事ドットコム",
-      "company": "楽天",
-      "source": "時事通信",
-      "seen_at": "2026-12-05T02:45:07.286142+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnMkh1R3pXNndPRlRYa0loTlNYZ01aRnVBdHJLWHdoUlh2Q0dPZm1DZ3d3aE5TRXBhWF9RdmxMUVBkdVJnc0U5d2lmbVZMT3k3aGVmRXZSdHJBWTR4RVpJbFF0NlBEOVJuQlpycQ?oc=5": {
-      "title": "リーガロイヤルホテル大阪を関電などが取得へ 外資から1000億円超 - 日本経済新聞",
-      "company": "関西電力",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-05T02:45:07.286142+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE96UFEyV1VPUGVmZnlwR01pY3NDNkZqc3Z4UDdxWjRzMlp1YjRJZTFfY21kLUtVbDB5SVA5c0JqLWdnOUdWVXBpN01leXFlWVBmV1FqZXJfTl9OWnY3S2Z0dHlvMDc4U2Q1VzBz?oc=5": {
-      "title": "【楽天スーパーSALE】最大62％OFF！GMKtecの人気ミニPC5機種が半額以下に！ - 時事ドットコム",
-      "company": "楽天",
-      "source": "時事通信",
-      "seen_at": "2026-12-05T05:59:55.232357+00:00"
-    },
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rcUdORHRwY1Y0a2JwVGxkRW9FeUtzT3BYNEpILTRTQldTcGVVX1M1YTNYWXpJdUc5T1d0TWJCTnptNHZ2MzUzSVZSOThZR1FUOE9SWktTXy05ZWxibDZDZXVibExUbW1iZC1JUQ?oc=5": {
       "title": "三菱商事、米国で「ガチャ」100店 セガ・タカラトミーと新会社 - 日本経済新聞",
       "company": "三菱商事",
@@ -1775,7 +1739,13 @@
       "company": "東日本旅客鉄道",
       "source": "日本経済新聞",
       "seen_at": "2026-12-11T13:41:34.849887+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSTE4RHlpem5GM3Mta0VBT1JiQmxEbU8zUzVtNVkyWHFfMGYzTGgxMEZfc2ktblB5b0tLQl9INEpuRkpsbzRhWHpIWENZWThVTHZ3ZnQxSGF2d0ZCOUJ3VmlfdG1adGZMX3BlTTRnTHA2c09naFFPRVpFdllaZldBSWtuY3k?oc=5": {
+      "title": "大和証券グループ本社・荻野社長「リスクテイクは、まず経営から」 - 日経ビジネス電子版",
+      "company": "大和証券グループ本社",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-12T10:52:10.843801+00:00"
     }
   },
-  "last_updated": "2026-12-11T13:41:34.850178+00:00"
+  "last_updated": "2026-12-12T10:52:10.844085+00:00"
 }

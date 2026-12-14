@@ -1,125 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wSnphS1A0RTQzMmE4VWRMZ1hscUdQb2ZjM1JKclB4Q1FleDBJWlZlQkdWckY1T1ZpeVdCY0ZRWmlPM0JkUlJfZDVEZnFVTnp4dzI3UFl0Q0lRRUhUcWUtc3ltYUk5TWtkMzNHMg?oc=5": {
-      "title": "豊田通商、水素還元鉄事業を展開する独HyIron社に出資 - 日本経済新聞",
-      "company": "豊田通商",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5dWlnOEFScDNoVXB6akpka3pxR1ZIaXB2TUNXT1N4aU1qQ3ByTllLNDZ0NDB2dGZCR2IyZUxBQ1JucXA1elczZGhyZ2pRSjUwdkVrbmpFbDhpenZvQzJ1a1p3VnRnVW9kczR3?oc=5": {
-      "title": "PMOは「進捗管理」から「経営を動かす機能」へ進化。日本PMO協会 「PMOアワード(TM) 2026」受賞5社を発表 最優秀賞はNTT西日本株式会社 - 時事ドットコム",
-      "company": "NTT",
-      "source": "時事通信",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RekdFeVZGbkVZeVJDSEZDSFYwamJMank3TF9YNXpYRFFjZ1FEZ1VZSUhUa2RsWkFZT2RwLVIyRUJ6eTJneWJVLVlsSGRxVzZpTE9TbHZWaENBbG1FaUcwQlJmSXNPSGJ2VXFQMQ?oc=5": {
-      "title": "東芝、エアバスと将来の水素航空機に向けた超電導技術の協力拡大に関する覚書を締結 - 日本経済新聞",
-      "company": "東芝",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXMHBxcDBOdkZ1TUUxdEk5ckk5OXBwTXFkN01FM2twNmpYOFA0YjBjbjdJU1o1MldVc0lETkxSdWRPUUM3bTRPekVHY3BnVTNpNFRZZFYwTmQtNGw3WWN3VVE1a0p0cFpIbjB3?oc=5": {
-      "title": "エアバスと東芝、水素航空機向け超電導技術の協業を強化 - 時事ドットコム",
-      "company": "東芝",
-      "source": "時事通信",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pQVRIT2pIcFlfOUZPT294OWJpS0hKT1d3R3piQUJ5enFBMVhZeGxWeWZtNk54S0lGRy1jcGc0Tm9wNmU2WU9MXzRCeVUyTkVXa0ppWklOdFVYc0l3aGFTcWRQeDFpeVY2NjhZ?oc=5": {
-      "title": "「年末の駆け込み」相談シーンでAIが勧めるふるさと納税サイトは、GPTが「さとふる」、Geminiが「楽天ふるさと納税」。StoryHub、AIの回答1,657件を分析したレポートを公開 - 時事ドットコム",
-      "company": "楽天",
-      "source": "時事通信",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NNGxOVTloRlFNek9lXzh2SWZsNklBeHZqSVpScmV5TXRBTU04aFcyLXhKR1lad2RCdDBMWU5kVjVTV0JyNEVnTkpzUlk3NHFHMnV1M3pKY1dNVGcza0s4Y3k5ZWxRMjhnek44?oc=5": {
-      "title": "ペイジェント「楽天ペイ」の包括契約スキームを提供開始。EC事業者の導入負担を軽減し、経理業務の一元化を実現 - 時事ドットコム",
-      "company": "楽天",
-      "source": "時事通信",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZRmxxUXc2bU5RelNBRk5YOEtRVllpajBZSGt1amNTaUpFeUhKOUVDZmREWjZmaV9NSWdIS3A3dDhzaU5TcDYtTjkxVUNMWEVibEYxSkNVdGxIVTlNYl9VZkxIUmpFc1U3VmdVdw?oc=5": {
-      "title": "楽天銀行株が一進一退 傘下証券が顧客へ被害補償を検討 - 日本経済新聞",
-      "company": "楽天",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE91VHRNSC1mWGlHVEFMbDNESWlFb0E5emxPa2h1d2JmSGU1V2RrUXoyXzdld2lFcmhuLXo4T1pEUGdxT2VnelF6TEJuWG5ldzE4c0NKUEt2cGlOZ01qOEFyVUhNSTh4SmFHNGdkTQ?oc=5": {
-      "title": "イオン、大学生向け衣料ブランドを拡大 28年に3倍の50店舗に導入 - 日本経済新聞",
-      "company": "イオン",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE55Ump4MXk4TkNWUVQyVWo4TVB5cW1TUTZ2d1RTRjVSTFItQzFuczhjak9SQTFROG5qUEk0VkdHRktTTnN5dG43Tm04TTlsZ05FMVJsQ01yZUtOM25UcWZqNTJQTjdYa01qdURF?oc=5": {
-      "title": "＜イオンモバイル＞節約志向にお応えし通信費負担を実質的に軽減！より無駄のない料金プランに進化し、料金据え置きで大容量を細分化！「５ＧＢ当り税込２７５円」で選びやすく - 時事ドットコム",
-      "company": "イオン",
-      "source": "時事通信",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JbmZrWkpYcTNhdDZyMm85ZkFPc3d1ZWJKM2FlQ0kxWXdoQk1ZWWJ2M0V1aXBGSTl1c09MMTFYMXRXQU9SQkNHT0J0T0RENGNfS1JqRXA1M3J3V193OHh5ZHVMUUlGLTBoMGdJ?oc=5": {
-      "title": "【栃木県・イオンモール佐野新都市】牡蠣も海鮮もお肉も食べ放題！「牡蠣奉行」が4名様から楽しめる団体食べ飲み放題プランを実施！ - 時事ドットコム",
-      "company": "イオン",
-      "source": "時事通信",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE85YzB2aEV1UXBXbWFBcXNNZk9QT0M0c09OdlVlOFJ3eE52T3BZVHVqMXVKZFpOWVRFb0d6dUhteHVQU1g2WWVLdy0ySmF2a01Xa28xb3NmS0dSYW1QQXA5cUpmZlpWSnZVVnVn?oc=5": {
-      "title": "イオンイーハート『紫あん』から期間限定の大判焼が登場！「鹿児島県産安納芋」×「自家製つぶあん」12月9日より発売 - 時事ドットコム",
-      "company": "イオン",
-      "source": "時事通信",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaQTB6TXpiTHdoVFkxbDlBVTNyek1xWTh0NW5zb1ZMNDJxYUZnLWN5R1RBdjBoWEpENTNyTFdVTkQ5eTJiZ0V3MU5JZ3ZMVHNfT0hjcGd6dWRlejZxVWZ5V2RFOTZ6akR4S3NV?oc=5": {
-      "title": "『じげもんちゃんぽん食堂 イオンモール仙台上杉店』「うま辛味噌ちゃんぽん」を12月1日（火）より販売 - 時事ドットコム",
-      "company": "イオン",
-      "source": "時事通信",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE04Vi1xM0dzNEE5Y3J2SHhFZXRqUk5iRTltTHN5QUpBdWdhUnVFOVQ0X0JlcW5kTVIyX3lxY2piYVVYcHVjbkVUMks5MzdPYzJsa3FXeWdvZWgwOFdaSmN3WWszd2UxdEJWdldN?oc=5": {
-      "title": "ホテルや公共空間の家具を、毎日の暮らしへ。KEYUCAイオンレイクタウン店でKAWAJUNの家具を12月5日（土）より店舗限定で販売開始 - 時事ドットコム",
-      "company": "イオン",
-      "source": "時事通信",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ieUt6b3R2SXVLbGM2UlJMdnlVOFcxWjFGRlRjVVFLVTFyU21KQ240anNLNGJ1MFd2VVRuQmxIbUJOYjBkdHdjSE9SS3NUOTUzOGZ5OEMzOHp2bl9tZXpWNFRmeUJsNXN0eVZRYw?oc=5": {
-      "title": "みずほ銀行：変更報告書（特例対象株券等） 提出者：株式会社みずほ銀行：日経会社情報DIGITAL - 日本経済新聞",
-      "company": "みずほ銀行",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE44UUpfei1QeXJhXy1MRnVyNF9NT0JFUTM5d2tGVEFJTDVMMkM5aGRSakJaNF83TUpqbjhqRGlzRTV4SXhDMVhHWUFrbFUzaENyUG51M0VRQW5SUlRkcWFPakwwRE15RU1PdzFodA?oc=5": {
-      "title": "みずほ銀行：大量保有報告書（特例対象株券等） 提出者：株式会社みずほ銀行：日経会社情報DIGITAL - 日本経済新聞",
-      "company": "みずほ銀行",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vaEp5VUEwZ3V2RW15dGJGZjRiR0FOSndTa0ExUHV1RjM5T3R3Y09ONUx5YkduamRiZFhXLWxrdnc0NV9kaGl6ZU9pa1VaVkhhMGVYYXFmTTEyZFZTelVFZU5kOE5ISE1VUi1n?oc=5": {
-      "title": "オリコ、「サイクルベースあさひ」全店舗で デジタル分割払い「ワケタラ」の取り扱いを開始 - 時事ドットコム",
-      "company": "オリエントコーポレーション",
-      "source": "時事通信",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE13bGtxMUxUQWZ0LUV0dGhhUzJIYk95bGZPVV8wQUlCVnY3Z1JZenlYRkp6MGRWTjNxN2E4bWVLdkpHdS1DOHM1Sm03dzdmWThVLTZLTlZpd2ZzYk95cC1YZTJycm0xLUVEeWlF?oc=5": {
-      "title": "JCBとイマーゴ、新たな購買体験を実現するUWB（Ultra Wide Band）決済向けのユーザーインターフェース・ユーザー体験（UI・UX）のリサーチを推進 - 時事ドットコム",
-      "company": "ジェーシービー",
-      "source": "時事通信",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YNnZuaTQ0TVRaYWZNLXJvUVEtQVZ0LUlnMGdDMGNuUTRyZDI4Z09xQVhHR29GZ3g1VWFwVjRHSlNwOVJ4cHVjZEN0dGxQVWNycVNDS1QxazRGc0VZSnljV2xud0swSjd1YmVB?oc=5": {
-      "title": "三井不動産グループの最高級ラグジュアリーホテル 『HOTEL THE MITSUI HAKONE』 2026年12月15日（火）開業 - 時事ドットコム",
-      "company": "三井不動産",
-      "source": "時事通信",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TRGpTVzZPRnJfekhMNmlxMVhZRWZaZ0k0c0puTEJuaEFIRGE0RG5CWmN6WVQtLWszZ3A5YlR5QUhTRGhKZDJNNl85cEF3RU1mSTZra3JOekNNZnhXZnUwZ3hqZUVxd2p5ODln?oc=5": {
-      "title": "三井不動産グループの最高級ラグジュアリーホテル『HOTEL THE MITSUI HAKONE』 2026年12月15日（火）開業 - 時事ドットコム",
-      "company": "三井不動産",
-      "source": "時事通信",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Cd1U4S2U1Qkpna0JSUE5OWHctWEphakNUSXlISDhSanB4aVRsN3dIalNfcXdHUjN6eGJBbTl2NWMyTUhFelhKbUVfUXptVFZEVksxWFVCeWZTTk1SQ2QwNlJDSl9IVi02Tzg0dA?oc=5": {
-      "title": "三井不動産が箱根に最高級ホテル、景観のためなら山も買う 旅丸ごと提供 - 日本経済新聞",
-      "company": "三井不動産",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-07T06:13:22.306277+00:00"
-    },
     "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBTV9ldEkza0R3LUUxenBFd0hFSGtoQzk2NHN3ZVVFTTdHTXhfcTg1TkowWEFVYVRWU1V6djdXazF1UTlrVVA3SGZmeEpNQ19hTVdyUkxBZ1dSZXZvbFdKM182bkZQZ1lvQ2Zr?oc=5": {
       "title": "NTTセキュリティ・ジャパン、脅威リサーチによる情報発信で警察庁長官より表彰 - 時事ドットコム",
       "company": "NTT",
@@ -1703,7 +1583,121 @@
       "company": "ジェーシービー",
       "source": "時事通信",
       "seen_at": "2026-12-14T03:15:13.049581+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE92NG9GazFxVFFObE44MHFnaG9paHpiWDRma2JEa041TS1MbG9UQmFDbXBlX05WeEhucWFaeXFaM1BMSzVWQkN5VTJhNWFlRmRQUDZ0dFRkazYwc2dWX0kxdjVmam5QNkNQX0MwRg?oc=5": {
+      "title": "IT機器の一元管理ツール、伊藤忠系ゲットイットが提供へ - 日本経済新聞",
+      "company": "伊藤忠商事",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tdDhBSnhpYTV3R08xNWJhdFRnVVhiclhkNk9FSkd4MW5ycUVRY1hvaUt1T2dKNlUwUW5kSjhZdWVUUTgxdEs2dkNTNm9DVWZGVmQzUVFwU2FGQUNuc1RKME5LeGk1Q2lEUkY4bQ?oc=5": {
+      "title": "NTT西日本、宮崎県西都市で先進通信技術を活用した自動運転EVバスの遠隔監視・遠隔介入実証を実施 - 日本経済新聞",
+      "company": "NTT",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DdlJQcVRvTVBnNUxNbFhRYmNJY043U2JJZXZUSG9jY05XZERnX3ZSWnhSOUNUay1yVnZhb2xDekt0aWJYTl83a2tLY1M0X2swSzl3blJRdE5CZ1FHNnJ6WW5xV1V5M1E?oc=5": {
+      "title": "「トヨタは長期でやる気あるんですか」 F1小松氏が豊田章男氏に憤った理由 - 日経ビジネス電子版",
+      "company": "トヨタ自動車",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjckFGQVVHU19YM3VLclBUTmR5M25IVjBXQXRzcUl0WTlzSmFaTjJPZnV5ZW8xT0dra3JhbDRhS0ktMGdEaGVBNDZobERhdTNoOW11VkwzbGVzR2VfUFpCaUMwOHhwM0RCcUtpWQ?oc=5": {
+      "title": "トヨタ車体、ダカールラリーに挑戦 ランクルで優勝奪還へ - 日本経済新聞",
+      "company": "トヨタ自動車",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TM2dRY0RZN3RSdUEzUWlDekplSVpJSHN0dHVsdm9xLXMxSGJOblVyenpEMTdQX0RtbllOTWo5aWpUYU5uUFFCYzNMdWFXcG14UHFlRjhMLWZzVlowQTQ0QVVvNDFsUVd2T2h6VQ?oc=5": {
+      "title": "楽天証券の情報漏洩、集団訴訟へ 法人と楠雄治社長らの責任追及 - 日本経済新聞",
+      "company": "楽天",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XOVRnbm9yRXR3dlFPUExXYUtES1ppa2RVZ3VFV2g3NGd0UV9RN0dZVnFYODA4THZ0a1RUWnRkZjFGcmlDYndXbTRrOFNyN1gza1hjOTdpbG5heWFlaUZ3VkpoRDkya2dtR3NFMW5JdHcyZGVKTm1mY2oxN1ZmZw?oc=5": {
+      "title": "東電HDが反発、楽天銀が高い、エターナルG続落（14日） - 日本経済新聞",
+      "company": "楽天",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8ycm5qUUc4OUcyOFFRenZtVHptTW1wVE1CV2s3SkVobG16OUpmeVM1eU8xS2NudWdZaktoZ3NiZW1MLW9NTm1KUW40Ukd0ZDhwclRCSFZfM0pmWEZyOERsTVNvWGxrd2M?oc=5": {
+      "title": "楽天証券、穴だらけの防御設計 テスト環境の守りに「甘い考えあった」 - 日経クロステック",
+      "company": "楽天",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HLTdNWFRqSEN2bVFMNzFBZnRwcm5UaWhQblNqVE9sekFnbFZBcVFMbTYwalQwSE5CMzBlNUVocGRZVTlKbkhwQ0o0YkhVZURJMl9ncml6Z2RoOEhKUkt1X1FnbFl6QWQtdzNB?oc=5": {
+      "title": "楽天・Yahoo!・Amazonなど複数モールの受注を一元管理したまま無在庫オンデマンド製造を実現する、Printioネクストエンジン連携アプリ提供開始。 - 時事ドットコム",
+      "company": "楽天",
+      "source": "時事通信",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE4ybUFzcHp5TkhlazMxVWtxYVQtNW9vN21rM2FCM1o0YjJyLVZGV29oNWRURjRFcmNSMW9KakFUb0hJOTdOdGdNYTVyZWYzd0t2UmgyWGtqWnk5MjFkXzRKS1djTFlCUWxDYUE?oc=5": {
+      "title": "イオンファンタジー[4343]：『幻想水滸伝 I HD リマスター 門の紋章戦争』の当社限定プライズが登場！「ラバーマスコットフィギュア」12/16（水）AM0時よりモーリーオンラインにて先行展開 2026年12月14日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+      "company": "イオン",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wMUhmSFc3bXp0ZTUzczhNbVNWbWltaVJVMXo4ekdLTmxXRE5odVA1NDRPNVRjUkk2QnZidjNXbC1FSEJCdTlubDRMV0ZsM1BiSE9yZDI0SWJtaERIeThlRmV0VFVhLXgzVWFv?oc=5": {
+      "title": "『namcoイオンモール日吉津店』12月18日(金)オープン バンダイナムコグループ各社のオフィシャルショップ3店舗も登場 - 時事ドットコム",
+      "company": "イオン",
+      "source": "時事通信",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3MGJMVHNEaXQ3dWFpSGY1YTBPVFR0S3NlODlYX3pmUzc2bjVtcDlaTjE5Nk15dVVicXZiR1JqcTNoYWVPbXZoR2hieWFjYmtMZkxlbTZCdHFIVHlWSTNjTUhfRFNTTGZfR3lyTg?oc=5": {
+      "title": "JR西日本・JR東海・JR四国、「みせるモバイル定期券」の取り扱いを2027年3月13日から開始 - 日本経済新聞",
+      "company": "東海旅客鉄道",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOWVdHSWNhcnhTcm1jeUQ5dmJHc05zZnlPeTRyUlpTczdhNjQ0NG9pN0gyNXFIdjFyV1Ixd2lOXzRKTFd1bDVNTG9hdEF0VDh4ZUdLc092MEsxX0hDZVFrbHNob2MyZVl1VnpZ?oc=5": {
+      "title": "【Yahoo!ほけん】関西電力と連携し、月額50円から加入できる「インフルエンザお見舞い金」の 「はぴｅみる電会員限定プラン」の提供を開始 - 時事ドットコム",
+      "company": "関西電力",
+      "source": "時事通信",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VZzdybzFZSTNfRDlBczR3TEFoUnE4bUhNU2t4LTVXUlo4bnhoTHBMY1E3dV92dWs3VnZHMEtlaDcwSlFVbVB1TTJ2Nk90enR3ZEQ1T1RmVVpYUXBpTEpmeENMczRJOEM3QVVzWg?oc=5": {
+      "title": "BIPROGYと東北電力、巡視点検支援サービス「Mitekite」の販売拡大に向けた協業に合意 - 日本経済新聞",
+      "company": "東北電力",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hTkY3TDFsYWRTOFZJVjFZX25YYkpKV1c5N2liWjVyTEU1QjF4ZTNHbUQ1TEdUb2xKWWY2NzhOcFRaaEZIbDZ0OGxCeHk4NUNzb0lCcWZ2djVXdlZ0X1lWMzBZX0FnWDR1a0hZ?oc=5": {
+      "title": "BIPROGYと東北電力、巡視点検支援サービス「Mitekite」の販売拡大に向けた協業に合意 - 時事ドットコム",
+      "company": "東北電力",
+      "source": "時事通信",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2THFfaWdzQy1kMjdJYkw4ZGZmMl9lcHlkUFZCQzF1V3lJMHZwTnBoZWF4VVVVS2syd1daLUxmNnp1T2xTcnBqR3JwMENINWhBOUNrNkFzVGxvWW5wRnc?oc=5": {
+      "title": "◎日本原燃、再処理工場の完成目標断念＝延期は２８回目 - 時事通信ニュース",
+      "company": "日本原燃",
+      "source": "時事通信",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0NmhlQzgwV2stVXY3Vk1tZHdWUTJ0azQyVEpDbGtFWWs3QjRFMWQwbklsVVdZSFFCdkg3MWNMTVlfcS1CdENSZ3cxTWQxbHNtZExwRlNuSWwzY1d4ekRVWWhhVDg5UjhCaTNN?oc=5": {
+      "title": "JCB、映画『アベンジャーズ／ドゥームズデイ』公開を記念したタイアッププロモーションを展開！ - 時事ドットコム",
+      "company": "ジェーシービー",
+      "source": "時事通信",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YOF9DQzR3dzY1dGVDMnJ4Nkhvc0V0c1hOWW9LQXhQZ1pZVXpFdEFob3IwVnUyNXMxS3dFWmlIeWxQb2lYRlBVWlQ0dVpkQ2h5OENrNURqOXNtM3NRN3VMcmxyX3BEcGF2bGRv?oc=5": {
+      "title": "JCB、デジタルガレージ、キャナルペイメントサービス、松屋が連携し松屋銀座でステーブルコインを用いた店頭決済の実証実験を実施 - 時事ドットコム",
+      "company": "ジェーシービー",
+      "source": "時事通信",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE91V05scC1PR2tNOTMtQkJPT2ZfWGJxZG5ZR2lLQ0p0eThIc0VtcGZ4QlJJNWRlUmt1MlhYUHJJUFZHSVc1bGp1aVBwajVFTHRHVDR0UlN4RjVWaHVWWkRzbHBmYW9UcmpYVHc?oc=5": {
+      "title": "三井不動産アコモデーションファンド投資法人[3226]：国内不動産の取得に関するお知らせ （パークキューブ中野） 2026年12月14日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+      "company": "三井不動産",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uTG9HRW53bEhCMzFWb1hKbjB3ZjByTG9QTlhwalJadWJGZWc3NUh1ZGtuajAtcnF0VEdXbmZabWFxdFE0QzFWc0k2QmhLbVBfLWRtSGh5WnNmeXBqX0U5Zncwd2pGWmdiTlE?oc=5": {
+      "title": "三井不動産ロジスティクスパーク投資法人[3471]：資金の借入れ（グリーンローン）に関するお知らせ 2026年12月14日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+      "company": "三井不動産",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-14T09:19:14.268202+00:00"
     }
   },
-  "last_updated": "2026-12-14T03:15:13.049866+00:00"
+  "last_updated": "2026-12-14T09:19:14.268497+00:00"
 }

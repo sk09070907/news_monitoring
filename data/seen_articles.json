@@ -1,71 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBTV9ldEkza0R3LUUxenBFd0hFSGtoQzk2NHN3ZVVFTTdHTXhfcTg1TkowWEFVYVRWU1V6djdXazF1UTlrVVA3SGZmeEpNQ19hTVdyUkxBZ1dSZXZvbFdKM182bkZQZ1lvQ2Zr?oc=5": {
-      "title": "NTTセキュリティ・ジャパン、脅威リサーチによる情報発信で警察庁長官より表彰 - 時事ドットコム",
-      "company": "NTT",
-      "source": "時事通信",
-      "seen_at": "2026-12-07T22:29:31.038633+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qcHlSZ0JWYnZ5MjlYUjkwbVZCNF9JRjE1a0tBenM1Rmg5bW1xaGZnakNFWVUxSkJNUWRwQXN5cWlYZndfSVg0T1lrV1hOZU96YnozNnJJYWRMLWNtbjFRSmQ1LW82cG94NjNCZExRY0llMlRJWVFr?oc=5": {
-      "title": "アンモニア燃料100%でエチレン製造 三井化学、世界初 - 日本経済新聞",
-      "company": "三井化学",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-07T22:29:31.038633+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03NmIzRUJ4cGNUR3EwSlZLTFE2OEZzcE5lSHA2TXJTWWJfRUE1MnpnVjR6VGU2ZWMyazBXemx6TDhXcldaLWdKRTFtNHVSMnV5OVAtQ2tMVWo1YVhj?oc=5": {
-      "title": "「トヨタ自動車東日本」のニュース・最新情報 - 日本経済新聞",
-      "company": "トヨタ自動車",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-07T22:29:31.038633+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE16Njl6OTQzOFotQXFFMENmbmQ4LVdMUHF6UHA1N3hPZmlxaFdpdlppc1dnM2taSUdQQUNYRFZaeTRPMzJ4Tkx0b3pPUkRzMVlVZUYxQ1RKZ0d3U1kwT29vMUN6c2VPeTJKaVpDNA?oc=5": {
-      "title": "トヨタがめざす東北発リサイクル技術 廃バンパーなど東北大学と連携 - 日本経済新聞",
-      "company": "トヨタ自動車",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-07T22:29:31.038633+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EVmRraUlKTDJ2eXRwTzl2ZlRHbmJnWllXckJzalpqd2dfaTFtM0RTNmgzNF9CR19TNTlvc2cwYTZaV044UjFwMldpTnR0aU9pQ05PWG9BS2hLVzhZWkNsMlRXalFlWUJYUWM3QQ?oc=5": {
-      "title": "空の移動もレクサス トヨタ100年の夢、空飛ぶクルマやヘリで挑む - 日本経済新聞",
-      "company": "トヨタ自動車",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-07T22:29:31.038633+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BM1BDR3RoeDk5REFGYkZuMUtlMkdTT2J3bVU0eFpPRFVCMHJDaUJqRXdSbnFvSHpiZDkxOVJsX2VVLS1PYmVBTXpyQ1UxeDJ0ZmhQeFB4c1Y5SnRVZlpRdWs1UQ?oc=5": {
-      "title": "西武ＨＤ、２８６万人の情報漏えい 鉄道やホテル会員：時事ドットコム - 時事ドットコム",
-      "company": "西武ホールディングス",
-      "source": "時事通信",
-      "seen_at": "2026-12-07T22:29:31.038633+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSXlpd1NzTU9FVmNOTjdwbzdOLXN6Q3YySktvemtRRkM3aXBHZmJDb3FnUzV5NjYwd2NzcTltWVJPQTZNaTV5d0kySjRMd1JJVW14bkgwM1NuSGdKLWhCTHBmeVUyZWwxSFN2UVNLd00yZkpaR2lIYU1GdDNEQjEyTQ?oc=5": {
-      "title": "西武ＨＤ、２８６万人の情報漏えい 鉄道やホテル会員 - 時事ドットコム",
-      "company": "西武ホールディングス",
-      "source": "時事通信",
-      "seen_at": "2026-12-07T22:29:31.038633+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wOWkwM3V4dHBNUkMyMGt5RndKejVnYXYwcy0yNXU1V2FGWXdjMVBNMS0xUTI5b0hFQzk2UzhzazdTZVdfTE15dEFXVGs4bFFzS2NKMg?oc=5": {
-      "title": "西武ＨＤ、２８６万人の情報漏えい＝鉄道やホテル会員 - 時事通信ニュース",
-      "company": "西武ホールディングス",
-      "source": "時事通信",
-      "seen_at": "2026-12-07T22:29:31.038633+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YYUZCRFVkS3hYblJJVWJod09yajZhZ3lhWGoySHVzdG55SjR3TVk4d1FzTHlqcWxaalRiRF9IczZjWVJwUnRhVmZvWjhSdWZVdndIRg?oc=5": {
-      "title": "◎西武ＨＤ、２８６万人の情報漏えい - 時事通信ニュース",
-      "company": "西武ホールディングス",
-      "source": "時事通信",
-      "seen_at": "2026-12-07T22:29:31.038633+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE45XzNmOVVqUTgzcTJiT3hOTnNXYzREUG96ZDltV2R1OEczdjhibG9ZelZYTk9kYzlFTW94RXJxSjBhRGhlWEVfd1F6TUttbVVlMW13RFhJNjJJSDNBeUJMTE90OTZaUG5ENkdQcQ?oc=5": {
-      "title": "西武HD、会員サイトで個人情報漏洩 氏名や住所など約286万人分 - 日本経済新聞",
-      "company": "西武ホールディングス",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-07T22:29:31.038633+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ET0UzNzJ1UWEzVUlyZlE3YkhnSnB5S2hwX3lzLXpLUHVYTW93YjJYYlA5WnplZWNkOEFINmlYWEwyTlo5dmQ5TVhOZ1liWjl2VW91TXFqb2lXaWZNSFViY08tbElpUkJkWmc?oc=5": {
-      "title": "山陰合同銀行[8381]：サステナビリティレポート 2026 2026年12月8日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-      "company": "山陰合同銀行",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-07T22:29:31.038633+00:00"
-    },
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NYUFRX2hGdEpod1RZWWRKaGw5aUg5cFhSZ2hXT09rd2JwWk1DVDBVVjk3a2dwLXpFMHNkUEVXRHpfUi1SOWhDNmlCU1BSMFRHbnNTLVZJZ3l6MDZLY3VYZUk5ZmhFQ2h6akdR?oc=5": {
       "title": "三井物産セキュアディレクション、「サイバー決算継続支援サービス」を提供開始 - 時事ドットコム",
       "company": "三井物産",
@@ -1697,7 +1631,49 @@
       "company": "三井不動産",
       "source": "日本経済新聞",
       "seen_at": "2026-12-14T09:19:14.268202+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FUGtvVDZrN0xwOWJVVjRJTW1MeFBNN0ZGalh2dFBzT1diZktPa0FZTUE0OFNDVWUta3Qxa25pYy1mcnE1T0JyZWJvc1dSVThwQnJkYnNVa3ZLcFFsMHgzYnVMckdpTkdIU3Y2Rw?oc=5": {
+      "title": "三井物産など出資「サハリン2」からLNG輸入継続 米の許可、半年延長 - 日本経済新聞",
+      "company": "三井物産",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-15T00:32:07.175274+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE0ycXkwZlNaNHJqeDNkRjg4aGJHSGl6S0lpYXBKaF84UDZIN00wdlJ0ekE2M1pKZVRHZFYySVhEYldNMDd0TzQ4ckl2dDNNN0psVFloeDl4eWhvY0IydVNma1A1UzVTRUoxMlJHNQ?oc=5": {
+      "title": "日本製紙、旭川工場で新聞用紙生産 4年ぶりに再開 - 日本経済新聞",
+      "company": "日本製紙",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-15T00:32:07.175274+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nOXNTemcwSTN5S0VabWUyczNPc2E3ejl5VnY3eUI3S3JCek9mM3VmMXNQSzduNklLdWRseXdSR2x2a0UzSXFvN3BKTHMzSVVLWHdDUGdtcmYzYkQ3U0V0QzlYUC15NE9lTGdjWmVKMzlORkYzb1RR?oc=5": {
+      "title": "工場の自家発電、アンモニア95%で IHIがエンジン販売 - 日本経済新聞",
+      "company": "IHI",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-15T00:32:07.175274+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mWFlrVjhCcjRSM0pGN2xxWG9wS25NNjBCdUlXWXpEUkZSNF9jUFdCSzEwMlNqQ3ZBY2xjcENJVWF6am5USkI4aWdOa3NpT0NJS0tLSHVVRkNrZTBCS0h1dUtPZEItX0U?oc=5": {
+      "title": "楽天証券への集団訴訟「1人11万円請求」の勝算 情報漏洩の「安すぎる賠償」に一石 - 日経ビジネス電子版",
+      "company": "楽天",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-15T00:32:07.175274+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZN2FTdHkzaWF0UUZRWWVRR1BxXzFubUVUTFVwUnZPS1YtOFVUUUEwbE9LNVlQbGsteElNMEJQNENlMmdvTnZwMVZiY1JoeWNDLUxsMi1FZGpmZW9EeEFGSFd0MllwZlk?oc=5": {
+      "title": "楽天証券2000円、タイムズは3000円 情報漏洩の見舞金「跳ね上がる可能性も」 - 日経ビジネス電子版",
+      "company": "楽天",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-15T00:32:07.175274+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ILXh3N3dlaGpjanVnT3A1anJOVlVSVjJGQ0Q0cVJ2QmtBLVZIcjhZSDZjVlZBdVVsQjdyQV9Ddm5UZnd1bFBudUIxYm5kQXpVaW4xcWpFTmpzbWVNSDhrV2ZENXFkcUppVl9zYw?oc=5": {
+      "title": "日産販社、神奈川店舗に楽天モバイル併設 顧客層拡大狙う - 日本経済新聞",
+      "company": "楽天",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-15T00:32:07.175274+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fWEhSRjhQdVN3QURQV2UwR2ZNT0t6RUVzOGRBeW42b05oWXdua0pQaV9ONTV3ZmM4bjdVT1U0bmUwSUtaZ3dNejl6RWVpWTkyMVdpR2JvTmhRbW1rNlFteWt0ZmJOdUlXRHc?oc=5": {
+      "title": "楽天証券への集団訴訟／見舞金上がる可能性／ASEAN若者、中国製クール（2026年12月15日版） - 日経ビジネス電子版",
+      "company": "楽天",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-15T00:32:07.175274+00:00"
     }
   },
-  "last_updated": "2026-12-14T09:19:14.268497+00:00"
+  "last_updated": "2026-12-15T00:32:07.175537+00:00"
 }

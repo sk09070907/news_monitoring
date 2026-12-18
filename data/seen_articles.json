@@ -1,131 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZMHZvMW1NUXVvakwzTlRZTWFDVFdhRUQ3QWtJTmowbF9ZUkc2cmdoblhGYkc5NUJNNFV6M3k1LUt2Mlh4ejl3dFhvV3phcGNYOVJzX1Jxa1JSVDJ4NHNnUS0tQkdXMGllbTVPMw?oc=5": {
-      "title": "三菱商事、ベトナム食品のマサングループと戦略提携 成長市場を開拓 - 日本経済新聞",
-      "company": "三菱商事",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRzNHSDBNYmY5R3liYVlMd24xQUpsZVBkeU1oSlhGSVBtWVhvM1RoV3BBNXU4YWpOVGtkOTktXzZwa3NfZE1teFZCRlJPcnhEak5fS3hNY1IwMmJyQnNQOXBvbEtjSkludmFyNGEzOEpDa3dHUWk3N3FZc0l3eVlqcUN3?oc=5": {
-      "title": "画像・写真：エア・ウォーター、伊藤忠から出資受け入れ 経営再建へ協業：時事ドットコム - 時事ドットコム",
-      "company": "伊藤忠商事",
-      "source": "時事通信",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NUTEzOENRNU92Mno4TWZ5NjR5eDRSS1VuRzBsSjNzRV8zZ0lNV1ZEU1g2Rk40TFVObnIxcXZsNGduNFpkeEpKTmMzN2h2VThrS29ZeA?oc=5": {
-      "title": "◎エア・ウォーター、伊藤忠から出資受け入れ - 時事通信ニュース",
-      "company": "伊藤忠商事",
-      "source": "時事通信",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtMWJ2OV9XTERqQkVnWFlMVVdzbm1NZWwwejZPdV9aOUVjVkxxeTJnS2dEZ21TNU9VNzFMZWdoQjJ6Y1JVQ09QbXkyZmstVmUyM3h5M09KdW1obElIbnpNSklxWVU?oc=5": {
-      "title": "画像・写真：伊藤忠から出資受け入れ ：時事ドットコム - 時事ドットコム",
-      "company": "伊藤忠商事",
-      "source": "時事通信",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrb3BodUx1UC1FOXpVblNtLUFqVDFDUW5sQ1ZSZjZuVHg1RlBuOFY2VEdjbXNOeDZLNnJudGd3S2tLa2QtLWNDZG5MNFBPV1VKOWItVktMcG4xdHM4VDB0OU9aVzk4eHJnREFiag?oc=5": {
-      "title": "エア・ウォーター、再起へ頼った伊藤忠 オアシスとの対峙なお - 日本経済新聞",
-      "company": "伊藤忠商事",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81MHlNbUp4LUdXX2d5QzJwOEdYcWVyaVZ2VDM1b0ZsYkR3VnFZOG1CS0RXM3VYWWViaG5odWNkRzdtUlRGRjMxU2FMUHUtV0pEM3Z3eA?oc=5": {
-      "title": "◎東電・住商、グーグルへ再エネ供給 - 時事通信ニュース",
-      "company": "住友商事",
-      "source": "時事通信",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jaXROTXVJQ3pyVTlRMHdnZG1IWlBQVXFmSUFyem05bjU4bURKR1J4SzhQRTNvYld1Y1hid1lLd1dHakRIellyYkMtRTVqalI3Yzl4U29BU1lBUHNiQXVTZE9YaGtSV3JkWFdxRw?oc=5": {
-      "title": "決算:日本製紙株、旧村上ファンド系が買い増し 保有比率11.91%に - 日本経済新聞",
-      "company": "日本製紙",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnVtN3ptMDdVOUQtVWVodGRwNFQyb2xQaUNxTjlmMlFqaUd3bmxKM0h5el9ZMll6S3ZyTzBaUWRXdmRQZmRZcVFTMHhfcEh4dnZ2bS1DSDdoYzd0YUJ5SXp4WmZsY3pIU28wQy1neF9NYy1GclRybkRoODZpczdaeE9VTkNyQ3BWMXJ0UA?oc=5": {
-      "title": "ダイセル小河会長の経営教室「改革は全体最適の中で環流させてこそ発展する」 - 日経ビジネス電子版",
-      "company": "ダイセル",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CTlVjdVVYdVppMVBLUjdNQ2ctZ2FoNWtHN25MdHFxWHZrUFY4UTRIZ1JjcEhfV2JOdDctX3pTYXdrRE5mVFNSQWQtVTdZb1pwc2pvRmprWjJlMVhYRGh4QUpZdW1fN2c?oc=5": {
-      "title": "フジクラはなぜ株価50倍になったのか AI時代をつかんだ改革と核融合への布石 - 日経ビジネス電子版",
-      "company": "フジクラ",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XbURYS3lCRE5jY3V1d0dXM0M4ZWd5VXNraEJwWUFNS1p1V29mSXJnRzZuLU1Ib1A0UDhFUzdMOHg2bE1qWFhMRG9Ga2xRMXUwS2ltcHJqZWN0dVZJeU1MbmltWHE2SWVWd3JqZQ?oc=5": {
-      "title": "IHIとスペースデータ、衛星で工事中の重文・若戸大橋を継続監視 - 日本経済新聞",
-      "company": "IHI",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yMmYwMXVjQU94bEhLU3FKNTJBcS1tMEZBR1lsMHExdGhlQ1k5SW03cURBNnh2YWxiVDhWWGt0eGZtS04zaHotRVdLWnNrWEJUUV9oTDJHMWVmMkJWdjRjeGIxcXo2ZVFPMVdCRw?oc=5": {
-      "title": "楽天証券、KARTE不正アクセスで顧客情報156万件漏洩 年齢・性別など - 日本経済新聞",
-      "company": "楽天",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iY0RHcnIwTmdKbGplVWN2RDB1TXJYLWtfZVVDc2hlYktYRlVUdk5lbVM5cnNwOTM4Y0RaLVFENzJCVTlONDZiSEJQa2JPaWxtX2pYa3U2OXRlQng1dEIwNUZEVDhid085emdLQg?oc=5": {
-      "title": "楽天証券の情報漏洩「古典的な手口で破られた」 専門家に聞く - 日本経済新聞",
-      "company": "楽天",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lMGJqdjNiVWFMSE5EUjNmZVBTaGw1bVo2RnUwbm5qTURJTmNReUliTFpQR184am1tVGpReUMwWi1nZEJETnZqdnBTdHpWOXhzbnZxLUZ6ZmcyaHZDUlpHTkpmNA?oc=5": {
-      "title": "【マレーシア】自社ＡＩ導入、経営判断に活用 イオンクレジットが３０周年記念式典 - 時事ドットコム",
-      "company": "イオン",
-      "source": "時事通信",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa3ozVE5WU2h5TC1Fb3kxaDdzR2tyWGZycEY2ZnVZdVIzVUNYRzJxZ045MGlhdnNnLXVSbDhQRU5Kcks1djU2WVBial9VS2Q1RnZldUxmR1pyZTlCOW5BWURwd05ob0g0SnRndFVZSXJlUmFRVGk3QlhXbDRpOE9CdmJfTzlmQUpaUTJxbGFyRQ?oc=5": {
-      "title": "画像：「短期は数字で、長期は言葉で」 関西電力・E-Secondが得た経営の軸 - 日経BOOKプラス",
-      "company": "関西電力",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUzRxcXhmYU92Vld6VU1XeTU4aExweWp6X2NsQ0VyaklKV1JlUjdIOEdrVTE2TmRLMElrTlFrWjZOR1lhdXg0MXowbXBEbGtleHhKQmQzQU42TkVZMXZzMHNQVVl1dGQ5MXBHaHVzWEphNXpnRE5xLTEwdXlGOXl0ckRRa050eDdVZzhLTF9aUQ?oc=5": {
-      "title": "画像：「短期は数字で、長期は言葉で」 関西電力・E-Secondが得た経営の軸 - 日経BOOKプラス",
-      "company": "関西電力",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSUVtdDhqYkhoNnBXbzQ0ck9Bb3ZwdDJ3cndfTzlocGhmMGJtOXBWYTQzYkNZTGtpWnV4MTZnNGxoMmQ5ZXdnelp4NmtzU1BEbHE0UHhlTXd2d3JwMGQ0WEZxVm5sX25QVV95d3hVbldHbDNlZl9tVThOejNqZFFsT3p3R2xDalpKOVFXV2pmRQ?oc=5": {
-      "title": "画像：「短期は数字で、長期は言葉で」 関西電力・E-Secondが得た経営の軸 - 日経BOOKプラス",
-      "company": "関西電力",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWUFQWTJtZmdCeWhOYkdYcHVWNVVwbEdLVzNHX0hvMGY4T0k3cGIwejlMU241OGRUOV9yTEdmLUUzUVNkSE9FdFdkRmVVU19tcTR5MkhReFRnOE1FNEdSd1djMnVveTFBMndtZWlENVlfYTFVQkVocEdEcUM0OG5QbHdGaDdmSDRnY3U2a0ozSQ?oc=5": {
-      "title": "画像：「短期は数字で、長期は言葉で」 関西電力・E-Secondが得た経営の軸 - 日経BOOKプラス",
-      "company": "関西電力",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLWtsRHRVYmNmMWJYZXE5LUxrNlRFSnhRMmV6RXotZ3ZhdnU0SHNUa1FoNDdaU052VnhwSkZFdjVNRXhhd0ZLcVJBNWpDVWthQUZCVlFuN3hpX1BoYVhIbkVCMDFyZDRPSVUtT2JtSzdvZlBsdnB4eTVxMTdhQko0ZnBRamNwUDctUEdlLUxWRQ?oc=5": {
-      "title": "画像：「短期は数字で、長期は言葉で」 関西電力・E-Secondが得た経営の軸 - 日経BOOKプラス",
-      "company": "関西電力",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWUhkX2hfTzVaTTNlTmsxUXphQS1SQjUzNC1NREZDQVZpOWhROE02ZmlDOUZRUlJLQ3d6UjdaOER6ejBuOGFIR0dlMTQ2c2xzb1htc085YTNHVnVjWHlDTFJJQjA1UmoyczBTem9qaThIZnVIb2ZMRXdSRW5rdmpQdUl3VkhLbUZnZzdsVExJZw?oc=5": {
-      "title": "画像：「短期は数字で、長期は言葉で」 関西電力・E-Secondが得た経営の軸 - 日経BOOKプラス",
-      "company": "関西電力",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ha0pvQmdNVTFuRExUZ25nbktUemw1UzRmQzd5ZzUyaEdnMmhIdkx0V21rVWVsUVViM1l2b1hvYjkxejFxX3ZOT3hkSnR1X3B1N243TkRJSzlIQWlFZkdzV3pMcWtyUnNLRTAyNkV5M2lhSXJpOWxB?oc=5": {
-      "title": "大和証券グループ本社・荻野社長「リスクテイクは、まず経営から」 - 日経ビジネス電子版",
-      "company": "大和証券グループ本社",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLVRIWTVQenY0cF9oY19XSng4VHZsSTVveU1HM01BTXNOT1NBX0tqbGNETUFzQVB0MVA3NDR3UjBjSnNhYXA0eUpmYTQyN2NSb3Z2Tzdib2RreHBYLS15YmR6dFNyT0NnUzFDQTM4ZXprdVNycFpGZmpSUlJScEt3bFZyZ1FaVmxJcVAwU2s2RzVqRjBjRUE4MXQ2SkpjeF9fZVJrTlgyWEYySnZjWENDVi1YRnRPckJHT0xRcU9oNjliaHpfZk9Hc0JVQjQ?oc=5": {
-      "title": "三井不動産アコモデーションファンド投資法人[3226]：資金の借入れに関するお知らせ 2026年12月10日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-      "company": "三井不動産アコモデーションファンド",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-10T17:43:55.640774+00:00"
-    },
     "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1Z0tXWktWb3Y5bUd0RFUzNTFLUE1ZSGs4X05IRUI3NFpWQzRPcmhTQk9zX3VZTjJ6bjZVblEwblAzYnBFd0RkUjF0c29WcFZoajctNVBNckU0b2UzZmtIQldrZFhBaUFubnd3?oc=5": {
       "title": "三菱商事エネルギーと上野輸送が B5軽油（バイオディーゼル燃料）を活用した CO2排出量削減の取り組みを開始 - 時事ドットコム",
       "company": "三菱商事",
@@ -1643,7 +1517,49 @@
       "company": "森ビル",
       "source": "日本経済新聞",
       "seen_at": "2026-12-17T12:23:53.173806+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BNUd3NHNVRmptUkdtcGlSdVRfZ0otTDQyMXNOcklhbFMwNWFkeTJvUDVHOTBXS3E0eVgwRWpxOHExTi1GVDRQU3NHOS1ZV0hsRnJnNjd6dURtU3FMekhRbFoxNE1BMWdrTGc?oc=5": {
+      "title": "キオクシア、波乱のメモリ開発／マンション市場変調／ダイセル小河会長の経営教室（2026年12月18日版） - 日経ビジネス電子版",
+      "company": "ダイセル",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-18T00:07:24.016844+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sbXo0N0NvdDZFNVVRaF83alFGdlFLdW1iUEdRWHBMQUw3RG5GUTNhaUozazVVUTNJRkZ1WXBLelFabDRRamtwQjZtczFxYVFrTEk2aTdXcUx2UXRtOE9LQXlHN2xoTnM?oc=5": {
+      "title": "ダイセル小河会長の経営教室 「社員から特別扱いされない努力」仮装で社内盛り上げる - 日経ビジネス電子版",
+      "company": "ダイセル",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-18T00:07:24.016844+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jYzZQVHpFOURzVENrampyaVRPaTZWc3VRczlUdER0NUNSczNYYkktaVpmTThGcU9JZ054NXhrd1ZhZ2hlNFNDSHl5WmpLbl9ZMUpoRkljOHRONzlCbDNvV2JRTVJ5Wllrald0bg?oc=5": {
+      "title": "今日の株価材料（新聞など、18日）ENEOS、パプアニューギニアでLNG開発 - 日本経済新聞",
+      "company": "ENEOSホールディングス",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-18T00:07:24.016844+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YYklRQmZJaFYxRzJGYXNCalVBdC1yZXN4RXBYQ3RWcGpFVlRRa3VfcGczcG1vczVFSzFlT1ZoSHFiR05uWFlZUkVrTGdzMkZVTWc3LV9fNkUyM2pyQ1BnUFZueFg?oc=5": {
+      "title": "人材、設備投資、資本市場のすべてに対峙 脱・東芝流の10年 リスク最小化「身の丈」経営 - 日経ビジネス電子版",
+      "company": "東芝",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-18T00:07:24.016844+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlYm9jWHNWa1EtV0JwYmd6R1JYNlBIdG4xTDg5R0RkdWVlUUg0ZHFkTXdfZlBsODhNNVJRdDRON1dSRmlsR2lacmxzSWtKcnBKM0ZwZXd1bTJGRWhtdGxpZFFGOGFQS3M?oc=5": {
+      "title": "フィジカルAIも現場で「カイゼン」 トヨタやホンダは工場、KDDIはローソンで - 日経クロステック",
+      "company": "トヨタ自動車",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-18T00:07:24.016844+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVVptRnFrbUg3RnlsQWhoZFE0YjhZV1FKRXpEcFhZeERiRGFLbUo2ZmdCQV9YQkUxV3pac2xybGJkdExueDdpQmt6ZlNqRUZiVHZSZ0RGSlE3a09SY1RnOFc3M2hLcFpDa0RMR3I5VHM2T01nUjdtYnFOb2JaWHJVdDdWUHFCeWNud1VJYjU2ckRwY3BYeURfWQ?oc=5": {
+      "title": "なぜトヨタ「ウーブン」が読書会 新発想コミュニティーが生む2つの価値 - 日経クロストレンド",
+      "company": "トヨタ自動車",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-18T00:07:24.016844+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJTWNmR0xWYmIxTzNLa0ZQOEVSVVFhcmNXU2JhZmdGckZJTkRmYUJpbEJ6aTdOYWQwMWxlSm9JOVJlN1czY1JFMkc3WV9pSUZ4U2RSeEhCQlZzOEc2ZEo4?oc=5": {
+      "title": "【PR】生活者の「無意識」をAIで捉える 花王と楽天インサイトが実証した「動画×AIリサーチ」の価値 - 日経クロストレンド",
+      "company": "楽天",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-18T00:07:24.016844+00:00"
     }
   },
-  "last_updated": "2026-12-17T12:23:53.174159+00:00"
+  "last_updated": "2026-12-18T00:07:24.017072+00:00"
 }

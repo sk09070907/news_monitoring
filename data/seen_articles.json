@@ -1,11 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSTE4RHlpem5GM3Mta0VBT1JiQmxEbU8zUzVtNVkyWHFfMGYzTGgxMEZfc2ktblB5b0tLQl9INEpuRkpsbzRhWHpIWENZWThVTHZ3ZnQxSGF2d0ZCOUJ3VmlfdG1adGZMX3BlTTRnTHA2c09naFFPRVpFdllaZldBSWtuY3k?oc=5": {
-      "title": "大和証券グループ本社・荻野社長「リスクテイクは、まず経営から」 - 日経ビジネス電子版",
-      "company": "大和証券グループ本社",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-12T10:52:10.843801+00:00"
-    },
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UR0pPcEdrZTNaS2xaMGdYZ3ppRTJqUkZ6V2FLem9tb0J4XzFDV0owWEVBSWJadmJjV2N3SHhpd0x1MzgzSk16R2JIbm5FY21uWlVvcW1vNlI5ckpEX2N5ZEtfdGlFZXBCZm1n?oc=5": {
       "title": "NTT西日本、宮崎県西都市で先進通信技術を活用した自動運転EVバスの遠隔監視・遠隔介入実証を実施 - 日本経済新聞",
       "company": "NTT",
@@ -1439,7 +1433,13 @@
       "company": "トヨタ自動車",
       "source": "日本経済新聞",
       "seen_at": "2026-12-18T17:35:33.543865+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE53cVAzcmo2NjZYQ0ZSODJwTUlrNnJXM2F3MlJtS3k3NHZLOW1jMk1XM2dDbUcwMkVfRy05akM2UTU5LVdjTGlyRlNIMmJZeGhDR01IZHFuTGplV25ySWt5QWxxS0hvNHEzc2FV?oc=5": {
+      "title": "【楽天大感謝祭 12/19 20時開始】差し替えるだけでTMR化。合わせた調整はモジュールが\"記憶\"。日本上陸約半年、量販店でも選ばれるFrinkey「TMRスティックモジュール」が特別価格で登場 - 時事ドットコム",
+      "company": "楽天",
+      "source": "時事通信",
+      "seen_at": "2026-12-19T11:29:30.847495+00:00"
     }
   },
-  "last_updated": "2026-12-19T03:52:08.996588+00:00"
+  "last_updated": "2026-12-19T11:29:30.847834+00:00"
 }

@@ -1,83 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UR0pPcEdrZTNaS2xaMGdYZ3ppRTJqUkZ6V2FLem9tb0J4XzFDV0owWEVBSWJadmJjV2N3SHhpd0x1MzgzSk16R2JIbm5FY21uWlVvcW1vNlI5ckpEX2N5ZEtfdGlFZXBCZm1n?oc=5": {
-      "title": "NTT西日本、宮崎県西都市で先進通信技術を活用した自動運転EVバスの遠隔監視・遠隔介入実証を実施 - 日本経済新聞",
-      "company": "NTT",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-14T03:15:13.049581+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HYW01VHdfVlg3Q05qXzByUEI0SVFPdWsyU0pPVTVUNVVBd3AzN3JsV2xwWkpBTmVDbFZCNHNXOVJyanJfbDExOEZINVdOWERNQU96eUlNX0Z1bTB5WWFjNzRsZlVDQzlleDdGRw?oc=5": {
-      "title": "NTTドコモ、XREALが開発した有線型XRグラス「XREAL AURA」を販売開始 - 日本経済新聞",
-      "company": "NTT",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-14T03:15:13.049581+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OMUt6MXlzRllXQmlUMk9GMS1NSURENmJnMjlvRFZwUXlsajYtNXVHWmZTUWlIV1poZTZ1RWU1Mk9iWVc0UUc4NkNHLWppTTB3SGRWNVZtRm1TLWhWVENvM0xvVHJtcXkyMEhDaw?oc=5": {
-      "title": "楽天銀行株が大幅反発 楽天証券が情報漏洩で記者会見、楽天Gも高い - 日本経済新聞",
-      "company": "楽天",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-14T03:15:13.049581+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DN3dqYjQ4SHhtSVBKeGFVbkhUTUozOWtIcEdsUF9DSTM5WElWdXZ5MGNWYlNzVlFrYmVLM0M5c1Q2dTQ4Y1NudDdTQlBUeFp5WmEzMUMtQ09xbUdzbnAyWjZIX1JOc00?oc=5": {
-      "title": "楽天証券、3時間40分謝罪会見で露呈したガバナンス不全 「三木谷総帥」の姿なく - 日経ビジネス電子版",
-      "company": "楽天",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-14T03:15:13.049581+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE54SjZIZUQzZGhONmcwNW1LeVplWXdiQUwzMWpWbnVaR3FZNXNvOW5RV2YybVdZb3dDTFk3SmxLU2dVOExXRUMxdHVSQ3FUcnNlRHljUzNtcGRfSDktN0JDRHAydW5aOHdTWFE?oc=5": {
-      "title": "ソブリンAI、中国製に転換続出／楽天証券社長が謝罪／経営の武器になる教養（2026年12月14日版） - 日経ビジネス電子版",
-      "company": "楽天",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-14T03:15:13.049581+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWaW1fOUlkeU56cnFfRjNZQk93UU9Pb0dWc2NUaVRfenZRdExwQjJzZmVoVEpVRzhMTlhNMnUxc1N6Nld2RFlnb3VCS3dOWnAtaHFIc0xVZm5sSkdobERQS3VBaHBTaUFkQXFj?oc=5": {
-      "title": "『新世紀GPXサイバーフォーミュラ』のTシャツ2色が楽天市場「ノリモノ 楽天市場店」で販売開始。販売開始記念で12/14～12/18はポイント5倍 - 時事ドットコム",
-      "company": "楽天",
-      "source": "時事通信",
-      "seen_at": "2026-12-14T03:15:13.049581+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SckV0ZFlWMlRwb1BQNDhTcXg0a0E3WGJKamdRU2kzU2xEWWdHd0dTRmtsTEtXbFBTWlI1VnVpNXVMMzFyTTM5emdnUjhuaURyODB5LXQwN2ltS1JmZFo3YkFLdHJZZDJzV1E?oc=5": {
-      "title": "イオンファン - 日本経済新聞",
-      "company": "イオン",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-14T03:15:13.049581+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yNGlNdVc4RC1hU1ZvSGdzSWZTN01pRl84aUNBUGZQYXl2ZElNQ3pIUy1ObmN1ZEdTQjlzaDl5bXRoY3NmblpYU19URTVqTFNsZTZGRjNSWVdMeW5sN1FqdXZMS3pCYjNaSWc?oc=5": {
-      "title": "イオンファンタジー[4343]：『プラレール』の「超電導リニアL0系改良型試験車」が全長約60cmの超特大ぬいぐるみになって初登場！12/18（金）よりモーリーファンタジー・PALOにて展開 2026年12月14日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-      "company": "イオン",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-14T03:15:13.049581+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DcWZtYkxMWUpOY3c2N19qVEg2WjFXTlJWaWlwaFZoeEw1cFFEQkptdXB2S2JacGRNREluMktPQjhvSlpMN196TDc4OUd6dGpXUWpZNnNoWTNFMGpOS0E?oc=5": {
-      "title": "日本原燃、再処理工場の完成目標断念＝延期は２８回目 - 時事通信ニュース",
-      "company": "日本原燃",
-      "source": "時事通信",
-      "seen_at": "2026-12-14T03:15:13.049581+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sbmNVMTkxd3JVNi1hVUxiTTRYNFpfeWViYncyNTczWUlnWmRXMGQ3Vl94RjdqMS05Yl90SHZEdFdRQjVTaGlFSUlKbkt2RlJmdmhyOXRvM1Z0VnpIMHVkNWJJZw?oc=5": {
-      "title": "日本原燃、再処理工場の完成目標断念 延期は２８回目 - 時事ドットコム",
-      "company": "日本原燃",
-      "source": "時事通信",
-      "seen_at": "2026-12-14T03:15:13.049581+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Yc1B6ZDA3NlQzOVZaLUtoaWFRNHFUWTc0cEdRSnhRSWpnV09LR3JaaTNPQ24zN01LRjl0TVgteWdmWUJDLVQyZFBJZEdRYU5qd2YtMnZJMmFpM1dwVWVsNUlrU0pZT21TdWwtaw?oc=5": {
-      "title": "福島銀行の鈴木社長・森田副社長「SBI新生銀行と消費者ローン提供」 - 日本経済新聞",
-      "company": "SBI新生銀行",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-14T03:15:13.049581+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OV1Vpc1o0TjQ1Unk2MzVLcXNRTlptdGE5QTAzRUtiLVRkQmxrWVF3Z09kYldkNDRfSWdXak45b0dGXzBuQmFxS3ZFS2ctek16N01QdzU4Y2pKMUtpVERWanZQR25pbm9aM2o0?oc=5": {
-      "title": "【開催レポート】コミュニティ・バンク京信のお取引先の経営者・管理職向けに、Claude Code勉強会を開催 - 時事ドットコム",
-      "company": "京都信用金庫",
-      "source": "時事通信",
-      "seen_at": "2026-12-14T03:15:13.049581+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlRHJKb2ZIclFkQnVNOW1vc2tPYUl0RkNIamZidGJnMGZwNV9kNFVJRWhYdkRUTms0SlRuWFJFRXRqbGpGN0phZEtfS2h2RGo0TmxJbW14VzRjSzJ2LUZheGFqendiNnBJaHFV?oc=5": {
-      "title": "JCB、国内加盟店向け「多通貨決済サービス（DCC）」の提供を開始 - 時事ドットコム",
-      "company": "ジェーシービー",
-      "source": "時事通信",
-      "seen_at": "2026-12-14T03:15:13.049581+00:00"
-    },
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE92NG9GazFxVFFObE44MHFnaG9paHpiWDRma2JEa041TS1MbG9UQmFDbXBlX05WeEhucWFaeXFaM1BMSzVWQkN5VTJhNWFlRmRQUDZ0dFRkazYwc2dWX0kxdjVmam5QNkNQX0MwRg?oc=5": {
       "title": "IT機器の一元管理ツール、伊藤忠系ゲットイットが提供へ - 日本経済新聞",
       "company": "伊藤忠商事",
@@ -1559,7 +1481,61 @@
       "company": "三井不動産",
       "source": "日本経済新聞",
       "seen_at": "2026-12-21T00:06:12.370994+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvM0FLVGtkYzlOczQtV3J5UW50TFg4c1hLVXp1Yms1eDdKNzdNV2FtNlJ3eWRwR05ld2xULWJ0XzZEcFVnQlJlT3FlTXJnMFVDRDBsYmF0bTU2UGQ3b2lqamtPM1pEaUpib3dlVGttYUlxVXJkenNLTmZnZmVlZw?oc=5": {
+      "title": "楽天G株が3年ぶり安値圏、「情報漏洩」に揺れる モバイルの赤字脱却急務に - 日本経済新聞",
+      "company": "楽天",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-21T03:57:45.730183+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4bHJaVE9HMVNrd25MWk16YUZQeTFoOXFmUXRyTkV1R05xeUZiOXFWX2FtNzh2QlZmSzdmVkhfbWtrR1lLdVlfN0ZEaDNKSmFuWWJNVGFva25wX2VoSklUWWphY25tOFdERlZqMA?oc=5": {
+      "title": "イオンモール、カンボジア物流拠点に投資 国境紛争で供給網再編 - 日本経済新聞",
+      "company": "イオン",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-21T03:57:45.730183+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlWHhTbG5iOHFNcnFhR2dfU3lySE4wVFJNeFkxOVhYZ0pqUEZjY00zR0Y5VUNoRXNvUDdya1Jfc205dmIzN211dW1kZW4xNUNSWkI2czJzY1Y0NGJ0aWlVTDI0Z3lfaF84MHc?oc=5": {
+      "title": "イオンファンタジー[4343]：『サンリオキャラクターズ もこすやおねむ』を12月25日（金）よりモーリーファンタジー・PALOにて展開 2026年12月21日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+      "company": "イオン",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-21T03:57:45.730183+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMZFp5LWttek1uMXo5cmszdzVmR2lqSGtDYjBiTUVONHFjRkxrZkw0a3phWWxLRVlsMFk5ZjRabEV1QkhOcEsxUVZqYzVxSHlkdEJpcGhLYVpBMUZGd3JkdzdkWk5fODNmeWdN?oc=5": {
+      "title": "株式会社元年と大栄産業株式会社、リチウムイオン電池の資源循環に関する業務提携で基本合意 - 時事ドットコム",
+      "company": "イオン",
+      "source": "時事通信",
+      "seen_at": "2026-12-21T03:57:45.730183+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oSXF2ZkFYTDVDdkhucGx0dDlkaWtjUl9UemFzZ0NfSnFSZnpOeVp2UGo5SFFkUEhJRzdKbnBvb0JnTlptT2hpOEgtNXJER0w3bHlNbHpsdjQ1YmhjNzdqMWVmcC1qTEtfU1ZB?oc=5": {
+      "title": "【広島初出店】韓国発大人気チュロス専門店「STREET CHURROS」がイオンモール広島府中に12月23日オープン! 3日間限定、各日先着100名様にワンコインで提供 - 時事ドットコム",
+      "company": "イオン",
+      "source": "時事通信",
+      "seen_at": "2026-12-21T03:57:45.730183+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE45azVhSlZDd2dHX2UtRk4zc0dPNThiYkZwOWVxOEdWZDBTYU1GTjVoT1pLNDFheHROejBVdGZmZ2R0T1oweVJRYnI0alp5cVVNUGd0ZHVSVlkxcERJa09rT0xxR0xvUUJDTl9r?oc=5": {
+      "title": "【震災から15年】東北の牡蠣一盛り880円を千葉で味わう！「出張カキ小屋 牡蠣奉行」がイオン八街に期間限定で初開催！ - 時事ドットコム",
+      "company": "イオン",
+      "source": "時事通信",
+      "seen_at": "2026-12-21T03:57:45.730183+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NbXk2Tms4NGVQaHFHNDBiVlY3SW9iLXRyNWVleUN0NDlMMzVwWlg1Q085WFUzUFpjQ2xxNS1VOThRcjNUZnZsZ01SU2xIdl9vQ0g4dlhmNkc4V294NVVBMXE1NUI1MkI5ZEpTUA?oc=5": {
+      "title": "みずほ銀行：訂正発行登録書 (有価証券報告書) ：日経会社情報DIGITAL - 日本経済新聞",
+      "company": "みずほ銀行",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-21T03:57:45.730183+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHTXFDVmFrSVhBSXRwV25tdlBvS0xSUWZRQXhtNmpDSDA4anJLaUZjU1NCYnVGaFJMdkhnbmVLTWdWS2J4Qk5GWnpuZnJvaWNsTDMyLXZuMXlaSjNuMWtBbzh4SlktVnNsN2c?oc=5": {
+      "title": "大和証券グループ本社[8601]：当社が提供する「ダイワファンドラップオンライン」に係るシステムへの不正アクセスによるお客様情報の漏洩について 2026年12月21日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+      "company": "大和証券グループ本社",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-21T03:57:45.730183+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OMkI5enpuVGh3M25QUG5hSXhJMzBkSTRZd2h6UC1OeGgxdmoybUdWS1Y3QUsxWERYeF8zampGOEUta3BNQXdiS3ZOYW1YeVNtQ3hWSHFTWkNpSExLVVd3cXJpUF9XS3l4M0FONQ?oc=5": {
+      "title": "三井住友ファイナンス＆リース：臨時報告書 重要事項 (有価証券報告書) ：日経会社情報DIGITAL - 日本経済新聞",
+      "company": "三井住友ファイナンス＆リース",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-21T03:57:45.730183+00:00"
     }
   },
-  "last_updated": "2026-12-21T00:06:12.371184+00:00"
+  "last_updated": "2026-12-21T03:57:45.730482+00:00"
 }

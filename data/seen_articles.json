@@ -1,47 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FUGtvVDZrN0xwOWJVVjRJTW1MeFBNN0ZGalh2dFBzT1diZktPa0FZTUE0OFNDVWUta3Qxa25pYy1mcnE1T0JyZWJvc1dSVThwQnJkYnNVa3ZLcFFsMHgzYnVMckdpTkdIU3Y2Rw?oc=5": {
-      "title": "三井物産など出資「サハリン2」からLNG輸入継続 米の許可、半年延長 - 日本経済新聞",
-      "company": "三井物産",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-15T00:32:07.175274+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE0ycXkwZlNaNHJqeDNkRjg4aGJHSGl6S0lpYXBKaF84UDZIN00wdlJ0ekE2M1pKZVRHZFYySVhEYldNMDd0TzQ4ckl2dDNNN0psVFloeDl4eWhvY0IydVNma1A1UzVTRUoxMlJHNQ?oc=5": {
-      "title": "日本製紙、旭川工場で新聞用紙生産 4年ぶりに再開 - 日本経済新聞",
-      "company": "日本製紙",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-15T00:32:07.175274+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nOXNTemcwSTN5S0VabWUyczNPc2E3ejl5VnY3eUI3S3JCek9mM3VmMXNQSzduNklLdWRseXdSR2x2a0UzSXFvN3BKTHMzSVVLWHdDUGdtcmYzYkQ3U0V0QzlYUC15NE9lTGdjWmVKMzlORkYzb1RR?oc=5": {
-      "title": "工場の自家発電、アンモニア95%で IHIがエンジン販売 - 日本経済新聞",
-      "company": "IHI",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-15T00:32:07.175274+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mWFlrVjhCcjRSM0pGN2xxWG9wS25NNjBCdUlXWXpEUkZSNF9jUFdCSzEwMlNqQ3ZBY2xjcENJVWF6am5USkI4aWdOa3NpT0NJS0tLSHVVRkNrZTBCS0h1dUtPZEItX0U?oc=5": {
-      "title": "楽天証券への集団訴訟「1人11万円請求」の勝算 情報漏洩の「安すぎる賠償」に一石 - 日経ビジネス電子版",
-      "company": "楽天",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-15T00:32:07.175274+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZN2FTdHkzaWF0UUZRWWVRR1BxXzFubUVUTFVwUnZPS1YtOFVUUUEwbE9LNVlQbGsteElNMEJQNENlMmdvTnZwMVZiY1JoeWNDLUxsMi1FZGpmZW9EeEFGSFd0MllwZlk?oc=5": {
-      "title": "楽天証券2000円、タイムズは3000円 情報漏洩の見舞金「跳ね上がる可能性も」 - 日経ビジネス電子版",
-      "company": "楽天",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-15T00:32:07.175274+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ILXh3N3dlaGpjanVnT3A1anJOVlVSVjJGQ0Q0cVJ2QmtBLVZIcjhZSDZjVlZBdVVsQjdyQV9Ddm5UZnd1bFBudUIxYm5kQXpVaW4xcWpFTmpzbWVNSDhrV2ZENXFkcUppVl9zYw?oc=5": {
-      "title": "日産販社、神奈川店舗に楽天モバイル併設 顧客層拡大狙う - 日本経済新聞",
-      "company": "楽天",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-15T00:32:07.175274+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fWEhSRjhQdVN3QURQV2UwR2ZNT0t6RUVzOGRBeW42b05oWXdua0pQaV9ONTV3ZmM4bjdVT1U0bmUwSUtaZ3dNejl6RWVpWTkyMVdpR2JvTmhRbW1rNlFteWt0ZmJOdUlXRHc?oc=5": {
-      "title": "楽天証券への集団訴訟／見舞金上がる可能性／ASEAN若者、中国製クール（2026年12月15日版） - 日経ビジネス電子版",
-      "company": "楽天",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-15T00:32:07.175274+00:00"
-    },
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GNDNTUFVDcktxYmRjTE9RYWhseUFHRU1oa0ZRY2VweC00Q09KQm1EZmVsdlB1N1dMRzJWcHJsb0cyT1R1bW1Rdk0tTFpwNWxkZVRNWFhBaEpZY2hTOVR5bXZCZEtSbFE?oc=5": {
       "title": "千代田化工、受注優先やめリスク管理 三菱商事が「川上から川下戦略」伝授 - 日経ビジネス電子版",
       "company": "三菱商事",
@@ -1625,7 +1583,67 @@
       "company": "三井不動産",
       "source": "日本経済新聞",
       "seen_at": "2026-12-21T14:15:11.511903+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vc2o2T0NNT3Atd1NUbFR5RE1KamdBUTI2ak5YVW1PZ3Z0Rk9qMjVOVW1WS3E3QU1QbE9yUTlQeUd1cGxpaXJOTUdsREpKNDd6UlVlZkQ3Q1lEdTA3Z2NHMmNvUkN2V01ZWE5HcQ?oc=5": {
+      "title": "伊藤忠系、ITのツーストーン子会社と提携 クラウド技術底上げ - 日本経済新聞",
+      "company": "伊藤忠商事",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-22T02:31:49.053235+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14eHpBMHZ2bXZXZGV1SUIwZWNyN3c5R3dQQ2R4ekRCS0ViZnJGaE5wNl9KYXF0LXg3RHpoQlNOWmdxaXVpbEtsaFpBMElscTN5S25rZGV0ZmtFTzI5a194Y0xWSQ?oc=5": {
+      "title": "東芝：Arm® Cortex®-M4搭載システム制御向けスタンダードマイコン 「TXZ+™ファミリー エントリークラス M4Vグループ」の量産開始について - 時事ドットコム",
+      "company": "東芝",
+      "source": "時事通信",
+      "seen_at": "2026-12-22T02:31:49.053235+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE01Z3VNUWdaUkM0THZNVDF1YnZRSDI0aFIzd0wyaTF4eUR1OEFfaTJGM3piREloR05oSEIteHNfR1pWVklhZDBQRktqcmdxMkNFeVVGd0lVX2RueDY3VlFwQlprQ3QyeERsSmJj?oc=5": {
+      "title": "CATL製リチウムイオン電池セルが電池工業会の消防認定（型式認定）を取得 BITEXが認定取得を推進し、日本の蓄電池設備メーカーへ販売 - 時事ドットコム",
+      "company": "イオン",
+      "source": "時事通信",
+      "seen_at": "2026-12-22T02:31:49.053235+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sYTNKVXlBV0pRdmtYWEdtdFhGcDlCajdoV2hYNm92a3BYeUlhR3dlQkpham9ORWRNaWFJSGQ2U2M0T0xReEhxVG93Qlg4LXRPamVBcDB2ZjUycWdNTGJwNTlJNVpuYXUyMHdZ?oc=5": {
+      "title": "Balun ×JR東日本 プロジェクトの展開について：時事ドットコム - 時事ドットコム",
+      "company": "東日本旅客鉄道",
+      "source": "時事通信",
+      "seen_at": "2026-12-22T02:31:49.053235+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmbk9wRGJ4U3V3YTNYY1JoeHdiYzlEUjR6ak9uZ01xck5WRndhM0VGSlI1TDRRTHZEVThJd0N0SUxoWWhWeUlZNzl5V1FKdU83T0lqZzhfOHplSVRKejd6d0xtWnZ3M1lOemow?oc=5": {
+      "title": "「TEPCO DX・AX白書2026」の発行について：時事ドットコム - 時事ドットコム",
+      "company": "東京電力ホールディングス",
+      "source": "時事通信",
+      "seen_at": "2026-12-22T02:31:49.053235+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE80RWlWdUFxdGtycHZtMUxWS0Y0a2psM0J4SHQxNlhXamkwdEs0d2tGTzBwVTJOZ1ctLXpSWU5JWWE4V3gxX181NXp0dVo3eExYdTJWMi12MG9iU0JYeW5ObTRnTFVlbEF0RkI4?oc=5": {
+      "title": "AvePointを九州電力に導入、約1.6万ユーザーのMicrosoft 365管理を自動化 Copilotエージェントの安全な全社展開を支援 - 時事ドットコム",
+      "company": "九州電力",
+      "source": "時事通信",
+      "seen_at": "2026-12-22T02:31:49.053235+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKcWRld0M2blhEQ1k3bTljN3BTSnR0dThOSEZQMG5NdXhpdHFwNm5hM2Z5NnJralQ1dllqVjZGb19LQ1RXSmRFLUo5Y0tNcU9PSXJ5Xw?oc=5": {
+      "title": "◎〔決算〕山陰合同銀行、通期連結純利益予想２６１億円に上方修正 - 時事通信ニュース",
+      "company": "山陰合同銀行",
+      "source": "時事通信",
+      "seen_at": "2026-12-22T02:31:49.053235+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcDl1RmxnNFU1QzJ0emU1a1BRQmxpaUs2SFZlTWJMX2FQcnBfQ3pPZHREMjlDaWNDckx2VFVDV2hkQ2lMUFNjeHdrNWs2Sm94cmJBbkJkVWVidVFNNVphQW9hdFBhX2JEbE9rQmhFNzc1djBuVjBQdm9BQVpLVHZBSmF3?oc=5": {
+      "title": "暗号資産事業に本格参入 「証券と親和性」―大和証券Ｇ本社社長 - 時事ドットコム",
+      "company": "大和証券グループ本社",
+      "source": "時事通信",
+      "seen_at": "2026-12-22T02:31:49.053235+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KSDRNNlNOcFZvN2c4MDh3czI1SHpUZkxhV0x2SlJjYzFQQVFUamtxZmNvZEtNaGUyTlZqQ3pFZXlSc3ZrTzlkV2NOUFd6c0RHZmV3TkR0b1ZJRE80cWc?oc=5": {
+      "title": "暗号資産事業に本格参入＝「証券と親和性」―大和証券Ｇ本社社長 - 時事通信ニュース",
+      "company": "大和証券グループ本社",
+      "source": "時事通信",
+      "seen_at": "2026-12-22T02:31:49.053235+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WQjVVZDZlRVhTMDBDc2RBd3QtX2s0M2gtektXMUdQXzd3bnpwVnR5R1BMVzd3azMxbUFLSml1NGZJT1d2aklGNXQ0czU2Qk1CemlCZlV6WjFkYXhOZ3RYNVBldF9ua3lKc3pvRQ?oc=5": {
+      "title": "大和証券G社長「証券担保ローンの上限引き上げ」 個人向け10億円に - 日本経済新聞",
+      "company": "大和証券グループ本社",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-22T02:31:49.053235+00:00"
     }
   },
-  "last_updated": "2026-12-21T14:15:11.512191+00:00"
+  "last_updated": "2026-12-22T02:31:49.053472+00:00"
 }

@@ -1,41 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aZzVNVFlCRDgyUlh2ZWJNb1JqdUxLMVV4NXBlUTE4OWY2YTRvTlREbF9TOEJwVkpqS1VJQzgxak13T3NJYTY4a1o5YTVoSVdxcVpXelh2UnRtS18xdDlqV1dDRS1DTDU2VEU0NQ?oc=5": {
-      "title": "NTT西、レベル4自動運転「28〜29年に技術確立」 売上高100億円へ - 日本経済新聞",
-      "company": "NTT",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-16T20:47:04.387360+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhbG1vUVRHSGlOYlRHY2RZTElkUnNIRkJVbG9zckFKS0hsR2RrZC1wMGFORXlkWld2dC1WTjBuUTNxSVBURkVHVFc3S3pXemhKZkl6M2ZHU1QzeWhwWUNNaklR?oc=5": {
-      "title": "★NTTデータグループ★【サーバーエンジニア】協同組織金融機関向けシステム勘定系基盤業務 - 日経転職版",
-      "company": "NTT",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-16T20:47:04.387360+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rSkFhU0VvRE5QQzBON2xDZHZDbnFWMGk1X3gyVzFoRkdaVDhQSC1uNlVtVXI4anFGM2lIQjR4TWhYWkctNkwwc0hoU2V3dEl1V3RfOHphTE1ZdHRINjB0SWFEeDF5b2ZUV3NqcA?oc=5": {
-      "title": "3位は「ゆうちょ銀が勘定系をオープン化へ、2574億円でNTTデータが落札」20代以下の注目トップ10 - 日経クロステック",
-      "company": "NTT",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-16T20:47:04.387360+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SaHZlUEFpUXJDMnpmREZZakFSQUNvOU43TW9VTmMtX2hCVkVuZFlvX01EdVlyTnRRMFU5TTJYYkFyc2FWRGhqZ3RwZ2JpU1FhMFVWdF8zajFWWi1fc3k3bGFCV0NzX1JHR0dfQVRpcXlrZ0dlb3JF?oc=5": {
-      "title": "森林資源活用で収益源発掘 日本製紙、クレジット発行も - 日本経済新聞",
-      "company": "日本製紙",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-16T20:47:04.387360+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QdjRyR0dfZWROM0F4dnpsU1dyTFQtaXlCWFFCUU9kTDU2UHp6czhfLUpydzNQbWd5TGFhVzV4V0NtcGIyOFFsdEtTUDNMblFaWGVXQTBBX0JoNFhGcDlheklSSUJBTURPdUpGdQ?oc=5": {
-      "title": "「住所もばれた、本当に怖い」 楽天証券が見逃したデータ管理の穴 - 日本経済新聞",
-      "company": "楽天",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-16T20:47:04.387360+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4UnVncUZ0WUUzS25fdTIzZHpJdTRGTHJMNEU1bE9mMUNKNFVDVlNTR3V5ME9KeXY4dVVXSTFxTml0aVZPUXdVRjBYaE9WNTR0bnpuRmU2ZXJvd1pmanJQQmVLMGYtQVZiX1JJMw?oc=5": {
-      "title": "イオンがペロブスカイト電池採用、商業施設で初 40年に最大1000店 - 日本経済新聞",
-      "company": "イオン",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-16T20:47:04.387360+00:00"
-    },
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iQUMyQjJCYkFmVERKRzE4QnduM2tJVUNHaFRXcDN6YlNoSklYQXJVckczbGdSaFpTQXZEWEtOa3FodWp1NW92b2NTRHBtd3h3LVRWT0dwSVdTeGZpQVFxemlzS1FqSlBtbnVpQw?oc=5": {
       "title": "三菱商事の嶋津CFO「負債を機動的に活用、ROE12%は通過点」 - 日本経済新聞",
       "company": "三菱商事",
@@ -2051,7 +2015,61 @@
       "company": "三井不動産",
       "source": "日本経済新聞",
       "seen_at": "2026-12-23T13:08:13.471485+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBxMmJhRzNPNkpkdmJVZVdYakF5VFBjUTY0NHpmTW9vWEVZbjA0d0JzMUpEM2poWEkyX3dNNUlFdnppTG9kOGN3WXRlX0NmZjllOGlfQU9YbUo1R3F0T1k4N0ZoNmstanlBU0JHM1JKdl9YQQ?oc=5": {
+      "title": "NTTデータ、AIでCOBOLをJavaに 「可変状態」へリビルド、モダナイズ推進 - 日経クロステック",
+      "company": "NTT",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-24T01:05:06.896652+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5M1hHSVVpdndRS2p2eWVzZGpDbnNESWM0WWdsU0xRTE42bTRBWVU2SzBHSkJUbHVqNlZUNFlRU0NvXzI2SWZOX0tYdFZISzR1NnFRbW9nelpfenh4ZFJfbFJZd0ZRM1FwV0NpTA?oc=5": {
+      "title": "トヨタ・日産提携交渉 車産業の危機、70年来のライバル近づける - 日本経済新聞",
+      "company": "トヨタ自動車",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-24T01:05:06.896652+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MTEsxVVpzczluTW1yNWgzckhmUGMtU0xBTDR2Z1JNYWFOdVd0QXdvNWhTSFA5S3E4N0Q0bnVwS2dvTDdrc2pKZGlUbjg5a3N3WW9SeWhob0I2LWlRajBIVEdRUHM?oc=5": {
+      "title": "画像・写真：トヨタと日産、提携交渉：時事ドットコム - 時事ドットコム",
+      "company": "トヨタ自動車",
+      "source": "時事通信",
+      "seen_at": "2026-12-24T01:05:06.896652+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zbnRmdVhjVW5FMDBBNXhlZW9sRS1FM1hrWkVGcW15QUIxc3JKTWFpNnlDMGg1Zk8ydzdBR3lqejBCMFQ5aDYyWVlxN0lVYzBqWS1paQ?oc=5": {
+      "title": "◎トヨタと日産、提携交渉 - 時事通信ニュース",
+      "company": "トヨタ自動車",
+      "source": "時事通信",
+      "seen_at": "2026-12-24T01:05:06.896652+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zeExUbkRVWU9oSGpzdGZCMXVnYTlwNm82ZVZJSndkQTcwVzBoeVluRk9TTVlXWTBYdGhybXRhOVltTjhuNG5pQXN3WXNMR21wbm5MMUJIMkVJVG80TzNKWjVZMTdudXBBTWprOQ?oc=5": {
+      "title": "携帯大手3社の値上げで「官製値下げ」に幕、楽天モバイルに好機 - 日経クロステック",
+      "company": "楽天",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-24T01:05:06.896652+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTFJlSkhzeGV4VHNfREhoVXJrdURvVVBfTlgwbzIwY01lNjJWbDRqeXdGc3ozeGFDSy05SlRCOVB0UzFzZWY4LWV5Z2pqWkFldUMtZ3J1dHB5NmhjZVhwYnhMZE12NGVnQ1laY1BWS0pTNjhlTllFckU2aUhaWHRhbzVDNERKVkk?oc=5": {
+      "title": "東京科学大学など、Naイオン電池負極をAI再現 容量予測に - 日経テックフォーサイト - 日本経済新聞",
+      "company": "イオン",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-24T01:05:06.896652+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMZkVBWnZaTWZTaXdteUtmQ1RQdU9WX3hxMW1SbjVwOGRRbDJPalJIZGwzTVdkejd4cU9hd0NnN0RWdWJ6Q2hfdnVINFNhWGlRMjltMFJrVE1HdG9FcENqbVFqV29KbGtpQ0lVRw?oc=5": {
+      "title": "商船三井の田村社長、コンテナ船スエズ回帰で運賃急落「やや短絡的」 - 日本経済新聞",
+      "company": "商船三井",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-24T01:05:06.896652+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00VXFaUlZLZG5xSVktbVZOMWdyenllZkpCYUF4b3RRSXZaQWJlN2ZGZEhXd3djT0JOcXpDUDlHQ3ZvNE1wcE93bVZPeDhjQl9zY0hybDhHM0wzaDA?oc=5": {
+      "title": "「九電みらいエナジー」のニュース・最新情報 - 日本経済新聞",
+      "company": "九州電力",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-24T01:05:06.896652+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QSzZRRzJ1MDAwZW90UEduNTFpZVpRejJ3VXo1SGZNdV9TSHRNRmpVZDNjS2lqX3YxdWdobjE5a0J0cktRVXRkVmdhNWo5djdYVVRRTEw1WVQwb2FxRHlPTDJfMHBtd1IxbnJDTw?oc=5": {
+      "title": "日本株ADR23日、買い優勢 野村とホンダ上昇 - 日本経済新聞",
+      "company": "野村ホールディングス",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-24T01:05:06.896652+00:00"
     }
   },
-  "last_updated": "2026-12-23T13:08:13.471790+00:00"
+  "last_updated": "2026-12-24T01:05:06.896955+00:00"
 }

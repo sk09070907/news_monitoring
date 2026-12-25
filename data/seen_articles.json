@@ -1,47 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BNUd3NHNVRmptUkdtcGlSdVRfZ0otTDQyMXNOcklhbFMwNWFkeTJvUDVHOTBXS3E0eVgwRWpxOHExTi1GVDRQU3NHOS1ZV0hsRnJnNjd6dURtU3FMekhRbFoxNE1BMWdrTGc?oc=5": {
-      "title": "キオクシア、波乱のメモリ開発／マンション市場変調／ダイセル小河会長の経営教室（2026年12月18日版） - 日経ビジネス電子版",
-      "company": "ダイセル",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-18T00:07:24.016844+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sbXo0N0NvdDZFNVVRaF83alFGdlFLdW1iUEdRWHBMQUw3RG5GUTNhaUozazVVUTNJRkZ1WXBLelFabDRRamtwQjZtczFxYVFrTEk2aTdXcUx2UXRtOE9LQXlHN2xoTnM?oc=5": {
-      "title": "ダイセル小河会長の経営教室 「社員から特別扱いされない努力」仮装で社内盛り上げる - 日経ビジネス電子版",
-      "company": "ダイセル",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-18T00:07:24.016844+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jYzZQVHpFOURzVENrampyaVRPaTZWc3VRczlUdER0NUNSczNYYkktaVpmTThGcU9JZ054NXhrd1ZhZ2hlNFNDSHl5WmpLbl9ZMUpoRkljOHRONzlCbDNvV2JRTVJ5Wllrald0bg?oc=5": {
-      "title": "今日の株価材料（新聞など、18日）ENEOS、パプアニューギニアでLNG開発 - 日本経済新聞",
-      "company": "ENEOSホールディングス",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-18T00:07:24.016844+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YYklRQmZJaFYxRzJGYXNCalVBdC1yZXN4RXBYQ3RWcGpFVlRRa3VfcGczcG1vczVFSzFlT1ZoSHFiR05uWFlZUkVrTGdzMkZVTWc3LV9fNkUyM2pyQ1BnUFZueFg?oc=5": {
-      "title": "人材、設備投資、資本市場のすべてに対峙 脱・東芝流の10年 リスク最小化「身の丈」経営 - 日経ビジネス電子版",
-      "company": "東芝",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-18T00:07:24.016844+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlYm9jWHNWa1EtV0JwYmd6R1JYNlBIdG4xTDg5R0RkdWVlUUg0ZHFkTXdfZlBsODhNNVJRdDRON1dSRmlsR2lacmxzSWtKcnBKM0ZwZXd1bTJGRWhtdGxpZFFGOGFQS3M?oc=5": {
-      "title": "フィジカルAIも現場で「カイゼン」 トヨタやホンダは工場、KDDIはローソンで - 日経クロステック",
-      "company": "トヨタ自動車",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-18T00:07:24.016844+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVVptRnFrbUg3RnlsQWhoZFE0YjhZV1FKRXpEcFhZeERiRGFLbUo2ZmdCQV9YQkUxV3pac2xybGJkdExueDdpQmt6ZlNqRUZiVHZSZ0RGSlE3a09SY1RnOFc3M2hLcFpDa0RMR3I5VHM2T01nUjdtYnFOb2JaWHJVdDdWUHFCeWNud1VJYjU2ckRwY3BYeURfWQ?oc=5": {
-      "title": "なぜトヨタ「ウーブン」が読書会 新発想コミュニティーが生む2つの価値 - 日経クロストレンド",
-      "company": "トヨタ自動車",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-18T00:07:24.016844+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJTWNmR0xWYmIxTzNLa0ZQOEVSVVFhcmNXU2JhZmdGckZJTkRmYUJpbEJ6aTdOYWQwMWxlSm9JOVJlN1czY1JFMkc3WV9pSUZ4U2RSeEhCQlZzOEc2ZEo4?oc=5": {
-      "title": "【PR】生活者の「無意識」をAIで捉える 花王と楽天インサイトが実証した「動画×AIリサーチ」の価値 - 日経クロストレンド",
-      "company": "楽天",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-18T00:07:24.016844+00:00"
-    },
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Sa0JJaURaZnVJd3ZoSy16SGFHZVg1ZFVtcjZkM1ZkOUt4WVlRV2ZzNjY3QkpkWGhqaTN3am1ESWJPb1Y4R2htLWgtSjJ6dlZ2akhLV1JfdDk0Nmh6RGhzWkpKXzY3Smd2U0ZkTQ?oc=5": {
       "title": "三菱商事、素材・社会インフラ部門を来春統合 事業の見直しを推進 - 日本経済新聞",
       "company": "三菱商事",
@@ -2123,7 +2081,85 @@
       "company": "東映",
       "source": "時事通信",
       "seen_at": "2026-12-24T13:16:26.036219+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtOVJTMS1ZUzYzcFlFSTVlY2hLWjlsczB3bld6R1lwVlBFa2VFTlZhTUpaWlRmS0hyeldlUjJDc2hWanVSc0RETWlUZUQxUEtNMDVJOTY0bzFnOTNQeUVuV29BS0NLVGRaeW5VTQ?oc=5": {
+      "title": "三井物産新社長、本命「金属資源」選ばれず 脱・権益依存が鮮明に - 日本経済新聞",
+      "company": "三井物産",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-25T01:01:46.936647+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XT0hxdkZzUm9xaDVsSkpPbE5xRFdIZlFJN0JRM0RneThsSDBvTEVfYXpBMmpjTEs3NWpjUGhaZHczUnZOeTJWekRCRkwwSkZkdTJqOVhzQkJSdTI5aURkeHJn?oc=5": {
+      "title": "豊田通商・今井社長「異能で50億人市場掘る」 インド・アフリカ軸の第三極に商機 - 日経ビジネス電子版",
+      "company": "豊田通商",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-25T01:01:46.936647+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE92cWdDdmxKaG5mcUl2OWdfNHlzUm1QTmpVd3FrSU82VGVwS0ttUEZ2NF9kbUFvc2FNUGRwU3RPbEV4S1JQV24zN2ZWOXIxT01aVWx5Z05Fei1YVUNyZ052ODRKemJjTDBscnFPUw?oc=5": {
+      "title": "レスター、パワー半導体販社の東芝デバイス買収 専門人材を取り込み - 日本経済新聞",
+      "company": "東芝",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-25T01:01:46.936647+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE50WUNnQVdnSmktM1h0Vmt0NGhWX185R0pLelVtOXRxdV9hbFd0cmF2VFdZU2xxT0JBQjJkSXZ1Z2NmNkZZNmlINVdJdG15OWJpRGJpa3BqalJfbDA4MTRRMG1ubW5fOEQtYnRsNw?oc=5": {
+      "title": "日産が2社に出資を要請 トヨタは「検討せず」、ホンダは再協議へ - 日本経済新聞",
+      "company": "トヨタ自動車",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-25T01:01:46.936647+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBubkxKM1I3akJuUTlidlNkemRrNjJYd1hSUDJtNl9hTWRHOEpTSk5WQ2xNUXhyR2JjbGs0cFlqZndYdnk1aHJWLW9rY3dxU3JrcFVnaEVqamY5U3RHOHc3NldhNVZFeGc?oc=5": {
+      "title": "トヨタ・日産提携交渉に部品共通化 中国猛攻で日本車「競争より協調」の難路 - 日経ビジネス電子版",
+      "company": "トヨタ自動車",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-25T01:01:46.936647+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfbE1CUWRhUmRyTFo4aVE1akdmMG9KTnZpQW5hRzAtMDhQYjdmcnktREtpWnpacnBlN2VtZEplSWV1V2w2NF9fTkhrNmlvS0M0WDVBcFNPdEswZ19Pb040R0xtWFkyb2ZzbEFWTzF1ODJKbHB5aEJlQnhmai1MdWM?oc=5": {
+      "title": "トヨタ､日産提携交渉の温故知新 再編促す3度目の外圧 - 日本経済新聞",
+      "company": "トヨタ自動車",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-25T01:01:46.936647+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nSmhDU1JwY2NrY2pwNjBFV2xEa2dkcDVaem16bGJwUzZxSmUxNVJ0UkFHWTViX0VHUVZjSHR4T01sbEt5WmdfLWJZYUo5VXpScVRaRDg4RXBsc29RWlBKODdpWTQ0REFzRl9GX1ZBVW95ZlpmQzg0RENqaVBQdWs?oc=5": {
+      "title": "トヨタカレンダー刷新、GW後に検証 次の焦点は休日増 - 日本経済新聞",
+      "company": "トヨタ自動車",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-25T01:01:46.936647+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xU3lPYks2b3ZQdTRVdEhRUGJiMDhoNVFzb1gtNTBmS2VwZ0pRS1FJclpqWnRFMkFZSHQ4THF1OFpkT203MWtpcGdDb3p4dUVNNTNPTDBibVBXUl8yWExMMG9MNGNZNVFnWi02MQ?oc=5": {
+      "title": "Euro NCAP、安全姿勢「差が拡大」 メルセデスやトヨタ高評価もダチア苦戦 - 日経クロステック",
+      "company": "トヨタ自動車",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-25T01:01:46.936647+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfZmRSMW90UWhWSlJGNzZhMFB4ckdNek5YR1p2RXpqQTFtOXFoZ1ZWZHl6NWMzeFdMLWRYUUduR2lOZkJxa01wYThidjVZQm15TnVqMA?oc=5": {
+      "title": "日産、ホンダと資本提携検討＝トヨタとも協力協議、勢力図一変も - 時事通信ニュース",
+      "company": "トヨタ自動車",
+      "source": "時事通信",
+      "seen_at": "2026-12-25T01:01:46.936647+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KVnJaNnJIZndQMTlOQnYxamI1cWxLVWRNR1RnRUNIY19HTlI5Qk9iUWFGNlV1akFYVDNvSmdpR0VHaTB3NTBTaXM2cjFMLTl0dVFBZi1iR3BNam9jYlRFOVVFbw?oc=5": {
+      "title": "日産、ホンダと資本提携検討 トヨタとも協力協議、勢力図一変も - 時事ドットコム",
+      "company": "トヨタ自動車",
+      "source": "時事通信",
+      "seen_at": "2026-12-25T01:01:46.936647+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LdWFVWmVrTko0eEZfSlRaQUxvaUdwRVU3RDY0RUFlVE5GcERkOGFfUjhNMExSZmFRNXZqUE10N1ZIaUdNTDl5eWdIamI4WXpISmdXR2RQT19kaFd1TEVWZUFOX2swbi10OW51Mw?oc=5": {
+      "title": "情報漏洩の楽天証から資産流出、SBI証へ600億円 対策は業界の課題 - 日本経済新聞",
+      "company": "楽天",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-25T01:01:46.936647+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nNTE3eGswbU5UYmpzdXlEWXNROHpDNWtWZHpsSnk2UVpqczl3V25tZzQ2MERfZDdXeWtrbVU2TEFqWHdRYmZ6MWl1dGF0Vml6ZVJkbWtkTHlJUkVwV2lUNUpZVUZ3UW4tMUJN?oc=5": {
+      "title": "16歳以上免許不要の四輪電動モビリティ「LBIRD」がSun Emperor楽天市場店で購入可能に。 - 時事ドットコム",
+      "company": "楽天",
+      "source": "時事通信",
+      "seen_at": "2026-12-25T01:01:46.936647+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE14Vm1tNDFJV0FPbXVsRngtLXJMN2Q4YVNjeFhKWlBzdGJDeVp1cGd5b1dKSGItR0lTZ25RYUtWSE9VTzk3WHk5dU9VM1J1NEdCNmhEY0dUV3hRcWlnUDFPOUFMWm9pWXFycmJ5VA?oc=5": {
+      "title": "北陸電力の松田社長「火力燃料の安定調達模索」 石炭調達の分散も - 日本経済新聞",
+      "company": "北陸電力",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-25T01:01:46.936647+00:00"
     }
   },
-  "last_updated": "2026-12-24T13:16:26.036545+00:00"
+  "last_updated": "2026-12-25T01:01:46.936936+00:00"
 }

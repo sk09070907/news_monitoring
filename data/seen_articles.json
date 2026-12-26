@@ -1,17 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Kbzd3dHRIa2VXTC16ckYzbXhUYW9xSFJVY0dTQS1xVDZncUE3cFJQSW5WLTFkUEVKVnhJRlhNbVFBRXo3YUpIZy1odUtJTElhajlPdA?oc=5": {
-      "title": "○全トヨタ労連、ベア１万５０００円要求へ - 時事通信ニュース",
-      "company": "トヨタ自動車",
-      "source": "時事通信",
-      "seen_at": "2026-12-18T17:35:33.543865+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xZmhjM1VJX2t3MjFFM3VvV01KMFpmWDBVU2lJa1d3RTVQRnZxbFNBNklVT0RmRjBZbUM0Y2UwOUs2N2c3Y19sRVkyMWhqcllMeFVGcGtaUmlVY2ktQkhwX21ZaTl1cjU0eXNiWg?oc=5": {
-      "title": "全トヨタ労連、7年ぶり金額要求を明示 ベア1万5000円 - 日本経済新聞",
-      "company": "トヨタ自動車",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-18T17:35:33.543865+00:00"
-    },
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE53cVAzcmo2NjZYQ0ZSODJwTUlrNnJXM2F3MlJtS3k3NHZLOW1jMk1XM2dDbUcwMkVfRy05akM2UTU5LVdjTGlyRlNIMmJZeGhDR01IZHFuTGplV25ySWt5QWxxS0hvNHEzc2FV?oc=5": {
       "title": "【楽天大感謝祭 12/19 20時開始】差し替えるだけでTMR化。合わせた調整はモジュールが\"記憶\"。日本上陸約半年、量販店でも選ばれるFrinkey「TMRスティックモジュール」が特別価格で登場 - 時事ドットコム",
       "company": "楽天",
@@ -2165,7 +2153,13 @@
       "company": "東京センチュリー",
       "source": "日本経済新聞",
       "seen_at": "2026-12-25T13:04:51.942530+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxSXhVb0tjVFFac1NWU1h0MmJYWjdGMHBqNndELW05cXN2MjMyS0lsX3BYQ2IzTDJrc2llY2dmaE94MDNxdmFUTVJMT0FNS2g1d2FxYmRLcWtTaGpONzh2VVVwbzljbHg2eUU0Qg?oc=5": {
+      "title": "楽天G株3年ぶり安値圏、情報漏洩に揺れる モバイルの赤字脱却急務 - 日本経済新聞",
+      "company": "楽天",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-26T00:49:54.967811+00:00"
     }
   },
-  "last_updated": "2026-12-25T13:04:51.942979+00:00"
+  "last_updated": "2026-12-26T00:49:54.968173+00:00"
 }

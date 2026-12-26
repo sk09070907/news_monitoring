@@ -1,11 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE53cVAzcmo2NjZYQ0ZSODJwTUlrNnJXM2F3MlJtS3k3NHZLOW1jMk1XM2dDbUcwMkVfRy05akM2UTU5LVdjTGlyRlNIMmJZeGhDR01IZHFuTGplV25ySWt5QWxxS0hvNHEzc2FV?oc=5": {
-      "title": "【楽天大感謝祭 12/19 20時開始】差し替えるだけでTMR化。合わせた調整はモジュールが\"記憶\"。日本上陸約半年、量販店でも選ばれるFrinkey「TMRスティックモジュール」が特別価格で登場 - 時事ドットコム",
-      "company": "楽天",
-      "source": "時事通信",
-      "seen_at": "2026-12-19T11:29:30.847495+00:00"
-    },
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE03LUhRcTVvZHpIWDhsWnhHaDNjMjR2NHlKRlR4Qm0ydmlBUUtYb1BPRmdCYkJaU0NCb2cyN0I4QVZiX0hMOUdpdHc1VlpJbmQwX3dic0dUTzFzNk1ib05MRk9EbGNUNVVYX3Z3UQ?oc=5": {
       "title": "イオン、ブラックフライデーが年間最大商戦に 参加型企画で来店促す - 日本経済新聞",
       "company": "イオン",
@@ -2165,7 +2159,19 @@
       "company": "三井物産",
       "source": "日本経済新聞",
       "seen_at": "2026-12-26T04:36:10.603479+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uVk5rbi1YN1dGYUJPUDZyZEMyY3ZaOFVvQU5VVUZRbTNaaWhiQ2FOSEJQMjBhZ0lLaGxURE1sY2s4Z1pKSDM4TE5TbDliSlV3aXVSbnl5eUNRaGRsMzRiYkpwbUoyM0drNU9F?oc=5": {
+      "title": "【楽天ふるさと納税でも受付中】ふるさと納税で最高のウイスキー体験を！香りを「咲かせる」革新的グラス × 「輪島の蒔絵」がさらに充実！ - 時事ドットコム",
+      "company": "楽天",
+      "source": "時事通信",
+      "seen_at": "2026-12-26T12:25:58.849284+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HaGc0bnNlRGZWUkphNHJvQ0NsOU8yM1IyUERKN1VoN01aYW1Xd1RKYmE1TnE5ZFR5bmROcllFSXNzYkgxVlB2MVNOVXBsektVQ2ZRcktLdkdnWTBBclFxSm51WGNYNktmR3g5Qg?oc=5": {
+      "title": "関西電力、送電設備投資を500億円超上積み データセンター増に対応 - 日本経済新聞",
+      "company": "関西電力",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-26T12:25:58.849284+00:00"
     }
   },
-  "last_updated": "2026-12-26T04:36:10.603713+00:00"
+  "last_updated": "2026-12-26T12:25:58.849599+00:00"
 }

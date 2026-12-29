@@ -1,65 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vc2o2T0NNT3Atd1NUbFR5RE1KamdBUTI2ak5YVW1PZ3Z0Rk9qMjVOVW1WS3E3QU1QbE9yUTlQeUd1cGxpaXJOTUdsREpKNDd6UlVlZkQ3Q1lEdTA3Z2NHMmNvUkN2V01ZWE5HcQ?oc=5": {
-      "title": "伊藤忠系、ITのツーストーン子会社と提携 クラウド技術底上げ - 日本経済新聞",
-      "company": "伊藤忠商事",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-22T02:31:49.053235+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14eHpBMHZ2bXZXZGV1SUIwZWNyN3c5R3dQQ2R4ekRCS0ViZnJGaE5wNl9KYXF0LXg3RHpoQlNOWmdxaXVpbEtsaFpBMElscTN5S25rZGV0ZmtFTzI5a194Y0xWSQ?oc=5": {
-      "title": "東芝：Arm® Cortex®-M4搭載システム制御向けスタンダードマイコン 「TXZ+™ファミリー エントリークラス M4Vグループ」の量産開始について - 時事ドットコム",
-      "company": "東芝",
-      "source": "時事通信",
-      "seen_at": "2026-12-22T02:31:49.053235+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE01Z3VNUWdaUkM0THZNVDF1YnZRSDI0aFIzd0wyaTF4eUR1OEFfaTJGM3piREloR05oSEIteHNfR1pWVklhZDBQRktqcmdxMkNFeVVGd0lVX2RueDY3VlFwQlprQ3QyeERsSmJj?oc=5": {
-      "title": "CATL製リチウムイオン電池セルが電池工業会の消防認定（型式認定）を取得 BITEXが認定取得を推進し、日本の蓄電池設備メーカーへ販売 - 時事ドットコム",
-      "company": "イオン",
-      "source": "時事通信",
-      "seen_at": "2026-12-22T02:31:49.053235+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sYTNKVXlBV0pRdmtYWEdtdFhGcDlCajdoV2hYNm92a3BYeUlhR3dlQkpham9ORWRNaWFJSGQ2U2M0T0xReEhxVG93Qlg4LXRPamVBcDB2ZjUycWdNTGJwNTlJNVpuYXUyMHdZ?oc=5": {
-      "title": "Balun ×JR東日本 プロジェクトの展開について：時事ドットコム - 時事ドットコム",
-      "company": "東日本旅客鉄道",
-      "source": "時事通信",
-      "seen_at": "2026-12-22T02:31:49.053235+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmbk9wRGJ4U3V3YTNYY1JoeHdiYzlEUjR6ak9uZ01xck5WRndhM0VGSlI1TDRRTHZEVThJd0N0SUxoWWhWeUlZNzl5V1FKdU83T0lqZzhfOHplSVRKejd6d0xtWnZ3M1lOemow?oc=5": {
-      "title": "「TEPCO DX・AX白書2026」の発行について：時事ドットコム - 時事ドットコム",
-      "company": "東京電力ホールディングス",
-      "source": "時事通信",
-      "seen_at": "2026-12-22T02:31:49.053235+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE80RWlWdUFxdGtycHZtMUxWS0Y0a2psM0J4SHQxNlhXamkwdEs0d2tGTzBwVTJOZ1ctLXpSWU5JWWE4V3gxX181NXp0dVo3eExYdTJWMi12MG9iU0JYeW5ObTRnTFVlbEF0RkI4?oc=5": {
-      "title": "AvePointを九州電力に導入、約1.6万ユーザーのMicrosoft 365管理を自動化 Copilotエージェントの安全な全社展開を支援 - 時事ドットコム",
-      "company": "九州電力",
-      "source": "時事通信",
-      "seen_at": "2026-12-22T02:31:49.053235+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKcWRld0M2blhEQ1k3bTljN3BTSnR0dThOSEZQMG5NdXhpdHFwNm5hM2Z5NnJralQ1dllqVjZGb19LQ1RXSmRFLUo5Y0tNcU9PSXJ5Xw?oc=5": {
-      "title": "◎〔決算〕山陰合同銀行、通期連結純利益予想２６１億円に上方修正 - 時事通信ニュース",
-      "company": "山陰合同銀行",
-      "source": "時事通信",
-      "seen_at": "2026-12-22T02:31:49.053235+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcDl1RmxnNFU1QzJ0emU1a1BRQmxpaUs2SFZlTWJMX2FQcnBfQ3pPZHREMjlDaWNDckx2VFVDV2hkQ2lMUFNjeHdrNWs2Sm94cmJBbkJkVWVidVFNNVphQW9hdFBhX2JEbE9rQmhFNzc1djBuVjBQdm9BQVpLVHZBSmF3?oc=5": {
-      "title": "暗号資産事業に本格参入 「証券と親和性」―大和証券Ｇ本社社長 - 時事ドットコム",
-      "company": "大和証券グループ本社",
-      "source": "時事通信",
-      "seen_at": "2026-12-22T02:31:49.053235+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KSDRNNlNOcFZvN2c4MDh3czI1SHpUZkxhV0x2SlJjYzFQQVFUamtxZmNvZEtNaGUyTlZqQ3pFZXlSc3ZrTzlkV2NOUFd6c0RHZmV3TkR0b1ZJRE80cWc?oc=5": {
-      "title": "暗号資産事業に本格参入＝「証券と親和性」―大和証券Ｇ本社社長 - 時事通信ニュース",
-      "company": "大和証券グループ本社",
-      "source": "時事通信",
-      "seen_at": "2026-12-22T02:31:49.053235+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WQjVVZDZlRVhTMDBDc2RBd3QtX2s0M2gtektXMUdQXzd3bnpwVnR5R1BMVzd3azMxbUFLSml1NGZJT1d2aklGNXQ0czU2Qk1CemlCZlV6WjFkYXhOZ3RYNVBldF9ua3lKc3pvRQ?oc=5": {
-      "title": "大和証券G社長「証券担保ローンの上限引き上げ」 個人向け10億円に - 日本経済新聞",
-      "company": "大和証券グループ本社",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-22T02:31:49.053235+00:00"
-    },
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zR3VZc2ZRRTRtcE1wazZaQ3BtU1VCenFTWGd0NnBlV3FRUWVMeXBBNGxBOHpZT2YyMXh0d1k0UFVFV2l1V1lzUEZ1eUFWU0ZGdVl6Y1dJVy0tMHJaMjduN1c5VUIyY2xjZnVn?oc=5": {
       "title": "豊田通商システムズと豊通シスコムの統合について：時事ドットコム - 時事ドットコム",
       "company": "豊田通商",
@@ -1961,7 +1901,37 @@
       "company": "日本ビルファンド",
       "source": "日本経済新聞",
       "seen_at": "2026-12-28T15:35:07.411498+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WdTZ3SFFjdVdPdEhQVmdNUEFJX0tMX29lU3RwLTRRcFdnbDNsbGtCU0gza1VtcHFhenhnNVN5QU9wZFVOUHJ6YVZtcE4zLTBEUmI1VTg1ZXREd3R4YTM3dTh2MDY3YmJwTGFFVw?oc=5": {
+      "title": "三菱商事やオリンパス、営業利益の定義統一 IFRS採用300社超が対象 - 日本経済新聞",
+      "company": "三菱商事",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-29T03:25:40.074045+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qRW10b213YkVFMkFFRTc3Z0RLb0RjcmJOSzE2NzRfd1hFWlBJNWlCT3FOanFQdktURm82N05wUXFrU2JRWFlqV2tDaVNnbVdtbXJESm9tWmdwbVdNS183R2d1RQ?oc=5": {
+      "title": "ＧＭＯ、ロジスティードが軸 トヨタ自動車、旭化成も充実―全日本実業団駅伝 - 時事ドットコム",
+      "company": "トヨタ自動車",
+      "source": "時事通信",
+      "seen_at": "2026-12-29T03:25:40.074045+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdkVHVHd3SEhMd3I1ZUZwcTFSN3lqRXlOWV9kNnp5ZnN0ZW1GN0lOcmkweVByQS1ldlQyT0hpWnNtNUQ5WFNKUzF2X01VNjljTklzNFVyRW13TGtSRG1HMzB4dVRVWUVQWXk1Y2hUZDlzMnNVcnZndmxWN1NlVGFnZnNn?oc=5": {
+      "title": "ＧＭＯ、ロジスティードが軸 トヨタ自動車、旭化成も充実―全日本実業団駅伝 - 時事ドットコム",
+      "company": "トヨタ自動車",
+      "source": "時事通信",
+      "seen_at": "2026-12-29T03:25:40.074045+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0ZEh5UUk3UnNIUXV2QU9JUkMyT3dOaHJYTGIxWUl0Tk9kVk5lQTE4dnd1OWE4VVVrTDFnYVFaZnVWbUo4S1NvQVhFZUUwSjlhaDlQdjFkN05MUEZkSnpxRnZ4TUVWSU5hV0E?oc=5": {
+      "title": "三菱ＵＦＪフィナンシャル・グループ[8306]：2027年3月期 中間決算短信（連結）＜米国会計基準＞ 2026年12月29日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+      "company": "三菱UFJフィナンシャル・グループ",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-29T03:25:40.074045+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE84bklNUDdmWC1CblJQNWY3SHhBM25tN0ZvWjR2SENMZmtaSjJ1OEVmNTZTRmFjaE5venBId0I2dHM5YWlkdHU4T1BNUVR6TG9ySmxnVzFHNkVWMy1qTWhDSmZpTXRBVDVpQ1h3Tw?oc=5": {
+      "title": "みずほ銀行、1月1〜3日にネットバンキング停止 サイバー攻撃を予防 - 日本経済新聞",
+      "company": "みずほ銀行",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-29T03:25:40.074045+00:00"
     }
   },
-  "last_updated": "2026-12-28T15:35:07.411806+00:00"
+  "last_updated": "2026-12-29T03:25:40.074409+00:00"
 }

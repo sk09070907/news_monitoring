@@ -1,29 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJTmNsa1BrWUU4aWVpS1ZaQ3lTb3lFLU1TbS12alVObWU3bkdWcTFoMEVGeXRSeEVwcEFVOTlVMThLMGdDOWw3eHNWMTg3ZGRqazh4Zll6cjhPWC1mY2hfUUszaXhuckVLajV0Qml4RE9SMzF2ay1B?oc=5": {
-      "title": "三菱商事連合が撤退の秋田沖 丸紅｢風車稼働､想定以上｣ - 日本経済新聞",
-      "company": "三菱商事",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-23T00:57:54.598069+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04THFKU2NYdEZGaXQxalk1bmtYSlMzdy03cDdlbmVmWkRsSk01QkNDd2NwWk5qalpXNy1KTjU1R0d0RHNNZHY2bk94M2k1WmZGMjByLThocWRvandjOWp4dWhIdktJY0E?oc=5": {
-      "title": "SAR衛星でつり橋をモニタリング、補修工事の安全確保 IHIなどが技術実証 - 日経クロステック",
-      "company": "IHI",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-23T00:57:54.598069+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLUFDTjYxWVJXc2J4eHhJdVRYVTB6dURaWkUybWNkN0RUQzQ1WE91QUZ3SEdZSExpX0NRNkxkNFNSRzI2cXhpblVsZXFmOG9ZUFV4eHJtdksyN0l3UWM4SGVTNDRZZ21CYkxNaU11aWVmWXJnbnhHSjFfejBMaFR6SS1JSHpDZ1cyUkE?oc=5": {
-      "title": "【AD】「構想と現場の溝」を埋める楽天メソッド - 日経ビジネス電子版",
-      "company": "楽天",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-23T00:57:54.598069+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1REJnSnk3cm9yRmUxdVcxRWUxVzhlZnAyb3UxdFRySnVjWmQ0NngxX0FWSU03eXNGNmZnNFJGanJIYVBpNldoeWJoV29oZDBSaTNHX1N0WG1HaUU2VndmVFJyS1Jsa0px?oc=5": {
-      "title": "野村不動産ホールディングス[3231]の株価・株主優待など。 - 日本経済新聞",
-      "company": "野村不動産ホールディングス",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-23T00:57:54.598069+00:00"
-    },
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ocHUzR19HVjAtYmhuanF6SGR6Y2lrRUs5SWZSODEtYm9JMXRrY1lMdEZnQVM2UWlKVnQ0QUkybFV6SW9Nd2JUWG9CVTN5YnZHMFhOVGlrdkFlY0cyQl8wWDAzLVJoS2xPT0lV?oc=5": {
       "title": "お買い物アプリ「カウシェ」、NTTドコモの「ahamo」と組み、アプリの中でクイズに答えて料金プランを学べる企画を12月22日から開始 - 時事ドットコム",
       "company": "NTT",
@@ -1613,7 +1589,25 @@
       "company": "日本生命保険相互会社",
       "source": "時事通信",
       "seen_at": "2026-12-29T14:33:12.546229+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vZjhlSGZCLUNUUzNqbGxIMGpfaGZwYjNPNG1pQS16eDB6ekpTWWdjUGs0TTN1R2NjT2ljSnRHWHh4cmpzV1RrSGE3OTQ5bmhacjhOWFZ2VndEbUFmMHFaMEtESVZ0eUpwTEpMcw?oc=5": {
+      "title": "三菱商事、米国でIP輸出に再挑戦 「流通まで関わる」に勝算 - 日本経済新聞",
+      "company": "三菱商事",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-30T01:45:28.287485+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xUXpTWWdNYm90dkM3WTBPUUE5cFowY3dHam9pMkZMcUwzQzhiemlDRGFvaFFaT2E1eFJEczlkSWgxd2JjV0xNLUFWMVVYNXF3ZHgta2x3NHVvSW9kR1NwYnVnQmZrVTNuNHpNSXJvd3dMS3NhUmF3a0tOUDFnQQ?oc=5": {
+      "title": "米国個別株騰落（29日） モデルナ6.8%高 イオンキュー8.3%高 コインベース1.7%安 - 日本経済新聞",
+      "company": "イオン",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-30T01:45:28.287485+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KSm1kRkZIRXpoX082OFU1WTBGNFFlNDlpbjRZWW83NHZ1Q05ZZzZQaUVMcl9jVXpaQUxvUFZBRE5vT2U3MzBVRTRfN2t6WXh4ZmthaVc0WkFVdzB2UjdwazBUVQ?oc=5": {
+      "title": "IR推進担当 オリックス株式会社 - 日経転職版",
+      "company": "オリックス",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-30T01:45:28.287485+00:00"
     }
   },
-  "last_updated": "2026-12-29T14:33:12.546513+00:00"
+  "last_updated": "2026-12-30T01:45:28.287719+00:00"
 }

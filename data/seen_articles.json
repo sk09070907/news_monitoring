@@ -1,59 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBxMmJhRzNPNkpkdmJVZVdYakF5VFBjUTY0NHpmTW9vWEVZbjA0d0JzMUpEM2poWEkyX3dNNUlFdnppTG9kOGN3WXRlX0NmZjllOGlfQU9YbUo1R3F0T1k4N0ZoNmstanlBU0JHM1JKdl9YQQ?oc=5": {
-      "title": "NTTデータ、AIでCOBOLをJavaに 「可変状態」へリビルド、モダナイズ推進 - 日経クロステック",
-      "company": "NTT",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-24T01:05:06.896652+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5M1hHSVVpdndRS2p2eWVzZGpDbnNESWM0WWdsU0xRTE42bTRBWVU2SzBHSkJUbHVqNlZUNFlRU0NvXzI2SWZOX0tYdFZISzR1NnFRbW9nelpfenh4ZFJfbFJZd0ZRM1FwV0NpTA?oc=5": {
-      "title": "トヨタ・日産提携交渉 車産業の危機、70年来のライバル近づける - 日本経済新聞",
-      "company": "トヨタ自動車",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-24T01:05:06.896652+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MTEsxVVpzczluTW1yNWgzckhmUGMtU0xBTDR2Z1JNYWFOdVd0QXdvNWhTSFA5S3E4N0Q0bnVwS2dvTDdrc2pKZGlUbjg5a3N3WW9SeWhob0I2LWlRajBIVEdRUHM?oc=5": {
-      "title": "画像・写真：トヨタと日産、提携交渉：時事ドットコム - 時事ドットコム",
-      "company": "トヨタ自動車",
-      "source": "時事通信",
-      "seen_at": "2026-12-24T01:05:06.896652+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zbnRmdVhjVW5FMDBBNXhlZW9sRS1FM1hrWkVGcW15QUIxc3JKTWFpNnlDMGg1Zk8ydzdBR3lqejBCMFQ5aDYyWVlxN0lVYzBqWS1paQ?oc=5": {
-      "title": "◎トヨタと日産、提携交渉 - 時事通信ニュース",
-      "company": "トヨタ自動車",
-      "source": "時事通信",
-      "seen_at": "2026-12-24T01:05:06.896652+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zeExUbkRVWU9oSGpzdGZCMXVnYTlwNm82ZVZJSndkQTcwVzBoeVluRk9TTVlXWTBYdGhybXRhOVltTjhuNG5pQXN3WXNMR21wbm5MMUJIMkVJVG80TzNKWjVZMTdudXBBTWprOQ?oc=5": {
-      "title": "携帯大手3社の値上げで「官製値下げ」に幕、楽天モバイルに好機 - 日経クロステック",
-      "company": "楽天",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-24T01:05:06.896652+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTFJlSkhzeGV4VHNfREhoVXJrdURvVVBfTlgwbzIwY01lNjJWbDRqeXdGc3ozeGFDSy05SlRCOVB0UzFzZWY4LWV5Z2pqWkFldUMtZ3J1dHB5NmhjZVhwYnhMZE12NGVnQ1laY1BWS0pTNjhlTllFckU2aUhaWHRhbzVDNERKVkk?oc=5": {
-      "title": "東京科学大学など、Naイオン電池負極をAI再現 容量予測に - 日経テックフォーサイト - 日本経済新聞",
-      "company": "イオン",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-24T01:05:06.896652+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMZkVBWnZaTWZTaXdteUtmQ1RQdU9WX3hxMW1SbjVwOGRRbDJPalJIZGwzTVdkejd4cU9hd0NnN0RWdWJ6Q2hfdnVINFNhWGlRMjltMFJrVE1HdG9FcENqbVFqV29KbGtpQ0lVRw?oc=5": {
-      "title": "商船三井の田村社長、コンテナ船スエズ回帰で運賃急落「やや短絡的」 - 日本経済新聞",
-      "company": "商船三井",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-24T01:05:06.896652+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00VXFaUlZLZG5xSVktbVZOMWdyenllZkpCYUF4b3RRSXZaQWJlN2ZGZEhXd3djT0JOcXpDUDlHQ3ZvNE1wcE93bVZPeDhjQl9zY0hybDhHM0wzaDA?oc=5": {
-      "title": "「九電みらいエナジー」のニュース・最新情報 - 日本経済新聞",
-      "company": "九州電力",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-24T01:05:06.896652+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QSzZRRzJ1MDAwZW90UEduNTFpZVpRejJ3VXo1SGZNdV9TSHRNRmpVZDNjS2lqX3YxdWdobjE5a0J0cktRVXRkVmdhNWo5djdYVVRRTEw1WVQwb2FxRHlPTDJfMHBtd1IxbnJDTw?oc=5": {
-      "title": "日本株ADR23日、買い優勢 野村とホンダ上昇 - 日本経済新聞",
-      "company": "野村ホールディングス",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-24T01:05:06.896652+00:00"
-    },
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZRktFd0dUWVNCeS1ldlQ2TDUwdEJRQmxSWFBCTldQdjczOElfSXp0dk1PV2Q4MmJBQ0szTklnYTVyMWpjdjAwYjF3YnFUTHJaX09iN0tnS2N4WmJ4ckx5Y3JMNG1YME9Bc3BF?oc=5": {
       "title": "【来年2/18開催】NTT澤田会長＆大阪大学・石黒教授が「AIと人間のミライ」を徹底討論！「LBSザ・フォーラム大阪」参加申し込み受付開始 - 時事ドットコム",
       "company": "NTT",
@@ -1181,7 +1127,25 @@
       "company": "楽天",
       "source": "時事通信",
       "seen_at": "2026-12-30T13:40:30.275100+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1icFRBczVhbE1jQ2tCWnVLenNNUDZXLVpLVlZRVjV1c2p6eEJVRXN5TkZUSzV5SlRrNHRXcnpoWnREbG9senRoRFB3QWtiOEpDZGlQeHJRckhEUWxoa2VyNk5JaS1hVGJkMWdqSQ?oc=5": {
+      "title": "伊藤忠株が8年連続上昇 6年連続はメガバンクなど金融目立つ - 日本経済新聞",
+      "company": "伊藤忠商事",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-31T01:28:41.210178+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4Nk9PQW9md2lwZUNTUk5lOWY0S2YyZnZXeDJUZzl2MVBNZGU1TWgwT2h5TDdCLUNERmNSZjJYQ0JUTmZPTG90N1JHc3R4QzhUSEZwTXJkTXdIdU91N2VXM3M1Nm1QUFBzMHFZ?oc=5": {
+      "title": "フィンランド前首相、都知事、IHI常務の言葉 女性リーダーの発言に注目！ - 日本経済新聞",
+      "company": "IHI",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-31T01:28:41.210178+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vbjJBQkFkc0tHNXZCZjdGOHBzcUQ3WnV4cDJIYzdUUmZ4bGdWblVRblBTU1hEVkU4dlkwWVhvVVpjUEZQZnZxTEhmSFVWN2tRZWM5SWE5M0tyYUpjcTdiSS13?oc=5": {
+      "title": "【豊田】空調設備などのメンテナンス／アイシングループ／年間休日120日／転勤無し／土日休み - 日経転職版",
+      "company": "アイシン",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-31T01:28:41.210178+00:00"
     }
   },
-  "last_updated": "2026-12-30T13:40:30.275383+00:00"
+  "last_updated": "2026-12-31T01:28:41.210394+00:00"
 }

@@ -1,107 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZRktFd0dUWVNCeS1ldlQ2TDUwdEJRQmxSWFBCTldQdjczOElfSXp0dk1PV2Q4MmJBQ0szTklnYTVyMWpjdjAwYjF3YnFUTHJaX09iN0tnS2N4WmJ4ckx5Y3JMNG1YME9Bc3BF?oc=5": {
-      "title": "【来年2/18開催】NTT澤田会長＆大阪大学・石黒教授が「AIと人間のミライ」を徹底討論！「LBSザ・フォーラム大阪」参加申し込み受付開始 - 時事ドットコム",
-      "company": "NTT",
-      "source": "時事通信",
-      "seen_at": "2026-12-24T04:53:54.363579+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qTGRGNnNZZERUZmF2cS1YMUhHUTZILW1TbTdRMm1XQkllSjJ0elRJZUJjSE1qbkNJSENDX0dHUWFIRi16dUdNa0t2ZFRlaUszYkJ4TldWYkkzU2o4V3YzbDhPZlBLbmlFY2FPNQ?oc=5": {
-      "title": "東洋エンジニアリング株が売り買い交錯 レアアース関連の思惑は継続 - 日本経済新聞",
-      "company": "東洋エンジニアリング",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-24T04:53:54.363579+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DZzJBblpHVk1neHlvOEpoX3p1eTB4UjF4QkZ3Z2c5MjExSnZ1TG1WTjJJT2h0cF9HUGU3YXVRU0JmSVExMXBmckR4YzlUcVZhMWE1ZEpZSWVsQzJBZ1B3QVJ5M0UtMzUzeUE?oc=5": {
-      "title": "フジクラ - 日本経済新聞",
-      "company": "フジクラ",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-24T04:53:54.363579+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VNjZtVlNTc0xONFQteWU4RjRTbDNzNktKQTNvSjNvTS1ic2tjRWRJelZMRXlxLXd3TFFwc0hVVUZGRW9jZlhGOHluVWRDWWVjSU9lUTVKLUtKQ1lnQzk1cTRwSjgyOG8wWEk4?oc=5": {
-      "title": "IHI・富士フイルム・日立 3グループ共同開催 窪田望《AIが消し去る声》上映・対話 イベントレポート - 時事ドットコム",
-      "company": "IHI",
-      "source": "時事通信",
-      "seen_at": "2026-12-24T04:53:54.363579+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HSWZoVlpNdlhZMDN2X3FlRFhaM3kzM3ViVklsbXNYMGFOLWgyU3VCOUdkVG54UzJCWWR6RFV1RllpT0kxOU9UOGN4WGZ6aUNEVjA1UmZhN0JxdkZvd0RFOEJzbHV1TG1DeGEw?oc=5": {
-      "title": "トヨタ、11月の生産・販売・輸出実績を発表 - 日本経済新聞",
-      "company": "トヨタ自動車",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-24T04:53:54.363579+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxNHoxNlNGQl9XdUdwMTZ5ODhhZC1WQWRPemkwcEpEOExYa3l2R09DUFFSeElGMWxUV1JlSUNMV0piaG5SeHFxdE9ENm1GSUtibzI2TGRPYl9YeHBabjBFVFRMdENjZm1PeU52OQ?oc=5": {
-      "title": "日産自動車株が一時14.5%高 ホンダ・トヨタと組んで経営再建に期待 - 日本経済新聞",
-      "company": "トヨタ自動車",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-24T04:53:54.363579+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yNElZa05JdDdsRGdPS0dwbzZLdG1pbWRPZ1hiNGp6Z2VqQjg3SjBKQmdSME02eTgzbGZOVFBzdGFKZEZha3VJX3lnRGUyM0tPaDNkNGR0aGxLTU0zYkVTSG56a19iVHNsNjdmTg?oc=5": {
-      "title": "車部品の輸入5年で7割増 中国製流入、トヨタ･日産提携交渉の背景に - 日本経済新聞",
-      "company": "トヨタ自動車",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-24T04:53:54.363579+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LMi1WMHFFdi1sa3JablBqS2FSczVCMndEdkRIVzNCYzljcmtmaFdEX1ZEY3gyYURwdUVoUWpSYlN6ZG1JdGh5U1ljcVhMSm1NVXZQUGs4RTNsVnRTNjZMVlNvaDZtNXV3ZHBV?oc=5": {
-      "title": "「60歳、新人俳優。」元楽天執行役員・早宮陽一、木下半太脚本・演出の朗読劇『TOKYO脳内ヒーローズ』に出演 - 時事ドットコム",
-      "company": "楽天",
-      "source": "時事通信",
-      "seen_at": "2026-12-24T04:53:54.363579+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PUXdZZmFtTndOcGhBNGg1dkFoWHFoSVU5LWRSY1pYa2M0aXFON0FIWDdySms2aldRc1FBWG94TFNGeXFUbi0zaW5UQ05KU3ZJa1p0cjN1dm1ET0xmbXNmZU16MlZFZUd2V0RN?oc=5": {
-      "title": "イオンイーハート『おひつごはん四六時中』年末年始を彩る「四福(しふく)のごちそう」 12月26日より販売！ - 時事ドットコム",
-      "company": "イオン",
-      "source": "時事通信",
-      "seen_at": "2026-12-24T04:53:54.363579+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YTzM4djhGV01zSFRjRXM2ZHRZdDBDTjdGVGIwNkRpTXhvcUdzUlQwYzBXS0o0dEI5Q2k1cTRiaVFpckZ0SnVGbGpqaWx0aEJOWGIxM1lfRzl0cmhGSlpXOGppZlZuWkVza2xr?oc=5": {
-      "title": "【広島工業大学】学生プロジェクト「SAM」がイオンタウン楽々園で再生可能エネルギー体験イベントを開催 - 時事ドットコム",
-      "company": "イオン",
-      "source": "時事通信",
-      "seen_at": "2026-12-24T04:53:54.363579+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE13S0V6MFlzaTdLTjZmUXZ3UFlsOXBxVV9jaWxQOWtCdFhzNDludzBadGdXQnlxTkJYcVVQOTVlVDhRbnpFS0NqZXQtZUE0S1ZHQUFPV1VfeEJoRVZwSmEtNXNUZXpQeXdRTDdn?oc=5": {
-      "title": "【東京都】「こびとフェス in イオン八王子滝山」を2027/1/7（木）～1/11（月・祝）開催！ - 時事ドットコム",
-      "company": "イオン",
-      "source": "時事通信",
-      "seen_at": "2026-12-24T04:53:54.363579+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tV04yMlhFRDdFdHJEb0tQNTI4MV9NX3BPZlRYV2ZFZzdZWmtJeHJicEJDU3dTWGhaZUZfYUZ5TlFTSldnckw0Q1ZwWVVIUV9WWkpLUDdCeUdKZDdfcGZmeWo2cC1oQkltZ1Fv?oc=5": {
-      "title": "【奈良県】2027年1月1日（金・祝）イオンモール奈良登美ヶ丘に「眼鏡市場」がオープン - 時事ドットコム",
-      "company": "イオン",
-      "source": "時事通信",
-      "seen_at": "2026-12-24T04:53:54.363579+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBENjV1Z2piTnZyd3Y4R1lLVGZySGRSd3JqMVhNUUs0MHo1QVlOWVFYVE1Xa3FqTG1oMWpfbWt1UVF4UlRTdXFKNEdkekJRVTNSelkzLTZNZXdSSWpDUG1FQTl6Nmd0THZZMFZFOA?oc=5": {
-      "title": "商船三井、効率運航推進プロジェクト「DarWIN」の省エネ効果解析手法および燃料削減量算出方法について第三者鑑定を取得 - 日本経済新聞",
-      "company": "商船三井",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-24T04:53:54.363579+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE91eDYwckdLd3pRVlBwdHZ2OHkxbi0wd0lRQWgyekxQSWNOTk5jdHpTVmpBN1N2UU5BYUtEb0tVTVdlWE5ieEFqSzhyb2R1ZDVSaDVnTnZQNDl4ck5vdld6VXpFemVOWjBGa2tn?oc=5": {
-      "title": "SMBCコンサルティングとANAビジネスソリューションが教育研修事業で連携を開始 - 時事ドットコム",
-      "company": "三井住友銀行",
-      "source": "時事通信",
-      "seen_at": "2026-12-24T04:53:54.363579+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yQnNZb0E5X0hfamkzeVgwTEZTbzN0ZmxJRDRkVndya1NwemlmclFzeERnNXZyZXJWbWFrSGFUV1BkRzNkZEdBeUNqVW9FUGMzZjVvcWRkdXpzczRTdDRsSmd1ei1kbm1mYnFz?oc=5": {
-      "title": "アカンパニーテクノロジーズ、みずほ銀行・西武信用金庫より融資枠を含む総額1.5億円の資金調達を実施 - 時事ドットコム",
-      "company": "みずほ銀行",
-      "source": "時事通信",
-      "seen_at": "2026-12-24T04:53:54.363579+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ha0JoMVV6eWpIMFd1LXlnUTJzTFBtdjQ0UVN0VjdDa3cyU1VhNDNjSlBnU3VHUnZmaTlMdzVicGxhUFJDNTJHbEU2YUlQLTg5ekVGU0RadmVFMFllN1V1ZFppTEhoUE5MeVQ5Yg?oc=5": {
-      "title": "かんぽ生命・大和証券グループ本社・大和アセットマネジメント、資産運用分野における資本業務提携の深化について発表 - 日本経済新聞",
-      "company": "大和証券グループ本社",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-24T04:53:54.363579+00:00"
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mXzFPbXRSOUtyc2FkdGdWWmxVS205UEFiWXVVY19aUTVKbjZVNGRnS2trMEtUQ3RWQUFDaUtCMS1fSW8xMXVMbThOaVhwZ1ZRb0o0ZkdITUhPUVFheG95cFpFVmtrY3J3OURZ?oc=5": {
-      "title": "【千葉県佐倉市】日本生命保険相互会社から企業版ふるさと納税による寄附を受領しました（12/22） - 時事ドットコム",
-      "company": "日本生命保険相互会社",
-      "source": "時事通信",
-      "seen_at": "2026-12-24T04:53:54.363579+00:00"
-    },
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3TnZWcTZVenJZQlUzSldjVGE2ZGo0bEI5M3g2TlBkdE9YOW5Kd3dELXF1VF9abG1aektJUkpjNTV2Yl92LTRKMlJ5dm01amxwYXhseFZBOHM2ZlQtWVFraG1Xa0laMlhvSnhneA?oc=5": {
       "title": "農林中金、三菱商事子会社AIGFの3号ファンド「AIGF III」と出資契約を締結 - 日本経済新聞",
       "company": "三菱商事",
@@ -1145,7 +1043,13 @@
       "company": "アイシン",
       "source": "日本経済新聞",
       "seen_at": "2026-12-31T01:28:41.210178+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RS3lZQ1JwODJvY0ItTFkyLWY0RzhveDVMNlBEckRiMlljZEdvQmdYRUpnbjlBRUpOcllkS0VlQU5uVWpQc2c3dEZZUlFSTENROUJ3Y0hYTDVEc1pZZm1pYzVQdDlIRlJXMnhyOQ?oc=5": {
+      "title": "リニア静岡工事やトヨタカレンダー刷新 中部経済、改革の27年 - 日本経済新聞",
+      "company": "トヨタ自動車",
+      "source": "日本経済新聞",
+      "seen_at": "2026-12-31T04:59:59.390266+00:00"
     }
   },
-  "last_updated": "2026-12-31T01:28:41.210394+00:00"
+  "last_updated": "2026-12-31T04:59:59.390546+00:00"
 }

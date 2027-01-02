@@ -1,11 +1,5 @@
 {
   "articles": {
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxSXhVb0tjVFFac1NWU1h0MmJYWjdGMHBqNndELW05cXN2MjMyS0lsX3BYQ2IzTDJrc2llY2dmaE94MDNxdmFUTVJMT0FNS2g1d2FxYmRLcWtTaGpONzh2VVVwbzljbHg2eUU0Qg?oc=5": {
-      "title": "楽天G株3年ぶり安値圏、情報漏洩に揺れる モバイルの赤字脱却急務 - 日本経済新聞",
-      "company": "楽天",
-      "source": "日本経済新聞",
-      "seen_at": "2026-12-26T00:49:54.967811+00:00"
-    },
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY0libFFKTGxzSEFHR3JQV3FlTS1adlRJem53c0lCbmpGTVB3TGpZWEZqMDlHWXgtNFZTblFmbmRVZjVnc2tsYldPS0x4d0VaeXhHTkNmS0ZMbmRDR0QteldPbWUtazNySUN1OGtqYnRqd3R0NENpX3ZBUm5JLWpibTB6NU9PVUNtREE?oc=5": {
       "title": "米アクティビスト、三陽商会に三井物産への身売り提案 成長投資を疑問視 - 日経ビジネス電子版",
       "company": "三井物産",
@@ -401,7 +395,19 @@
       "company": "北陸電力",
       "source": "時事通信",
       "seen_at": "2027-01-01T05:22:27.568109+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE05SVNDT2QwRGxlM3BFamNhOEYyWVVZRGUyZktpbzdZajlvMjJHNjhkc1FVbXlFM1ota1lISXZleklhS3F2azVqV2REVXNYeW15elF0R25zQTloc28xX1lYeFVmUlNsQjlVWG1ESA?oc=5": {
+      "title": "トヨタ・ホンダ、カナダ車関税引き上げに懸念 「米国生産にも影響」 - 日本経済新聞",
+      "company": "トヨタ自動車",
+      "source": "日本経済新聞",
+      "seen_at": "2027-01-02T01:47:55.715704+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BSmV2LUl2TDlEbUF2X0ZxNlhaTWVUOG5GZy02N2E0MGhyUWF5N1lpY1VZN0VMRUlxUjJlSzVoOVVGOUhlUXowdkhKT2QtajBqSXZJOUNaaml0Z3E0TFhBQVFPb1VfaWZPektiOA?oc=5": {
+      "title": "リチウムイオン電池、容量向上にカーボンナノチューブ負極材 産総研 - 日本経済新聞",
+      "company": "イオン",
+      "source": "日本経済新聞",
+      "seen_at": "2027-01-02T01:47:55.715704+00:00"
     }
   },
-  "last_updated": "2027-01-01T14:30:07.963553+00:00"
+  "last_updated": "2027-01-02T01:47:55.715882+00:00"
 }
